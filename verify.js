@@ -13,7 +13,7 @@ function check(name, ok, detail = '') {
 const dataCode = fs.readFileSync(path.join(__dirname, 'data.js'), 'utf8');
 const data = eval(dataCode + '\n; data');
 check('data.js が読み込める', Array.isArray(data));
-check('店は全八騎（8件）', data.length === 8, `actual=${data.length}`);
+check('店が8件以上ある', data.length >= 8, `actual=${data.length}`);
 
 const SLOTS = [[0], [1, 2], [3], [4], [5], [6], [7], []];
 // index.html の poem() と同じ組み立てを再現する

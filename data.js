@@ -103,4 +103,17 @@ const data=[
   "the maze/巨大な倉庫で六角レンチを回す|the silent manual/説明書の棒人間に救いを求める|the winding path/食堂でミートボールを数える|the weight of oak/搬入口で愛車の寸法を悟る|the high shelves/高い棚の前で番号を読み上げる|a forest of sofas/ソファの森で座り心地に酔う|the model kitchen/モデルキッチンで暮らしを夢見る|the checkout line/レジの列で戦利品を数える|the living-room floor/リビングの床に膝をつく|a mountain of sharks/サメの山で一匹を抱きしめる|the restaurant queue/食堂の列でホットドッグを握る|the warehouse depths/倉庫の奥で箱を引きずる|the returns desk/返品カウンターで理由を編む|the parking lot/駐車場で箱と車を睨み合う|the second floor/二階の見本市で一日が終わる|the plant corner/植物の棚で鉢の数を数える|the kids' kingdom/子どもの国で身長を測る|the lighting forest/照明の森で電球色に迷う|the textile mountain/布の山で肌触りを渡り歩く|the assembly night/組み立ての夜に説明書と睨み合う",
   "a pre-built chair/完成品を買うことはなく|the last dowel/木ダボが一本足りない|a flawless shelf/背板の木目は壁を向く|a second pair of hands/一頁目から二人いる|a fitting box/箱は車より五センチ長い|an empty palm/完成したのにネジが三本ある|a finished bed/今夜も床で眠る|the missing tool/六角レンチだけが家に増える|the shark/家具を買いに来てサメを連れ帰る|a potted plant/唯一の完成品は鉢植えだった|Swedish names/家中の家具がスウェーデン語|a stranger's name/知らない人の名前の棚に本を置く|the meatball at home/ミートボールだけは家で再現できない|a bed at 2 a.m./完成したのは午前二時|the blue travel bag/旅行カバンは青い袋|a showroom life/モデルルームに憧れて引っ越した|a plant that outlived the shelf/棚より長生きする観葉植物|the wrong box/同じ番号で違う箱を持ち帰った|the hot dog for the road/帰りのホットドッグが本命だった|the catalog on the shelf/カタログが本棚の一角を占める"
 ],
+[
+  "アマゾン",
+  "Amazon",
+  "無限の段ボール",
+  "cardboard box|wish list|one-click button|delivery locker|brown tape|bubble wrap|barcode label|review stars|search bar|gift card",
+  "Next-day delivery/翌日配送|Prime/プライム|Reviews/レビュー|Points/ポイント|Coupons/クーポン|Recommendations/おすすめ|Flash sales/タイムセール|Subscriptions/定期便|Gift wrapping/ギフト包装|Same-day delivery/当日配送",
+  "a cardboard castle/段ボールの城|an empty cart/空のカート|a full wish list/満杯のほしい物リスト|five stars/星五つ|a mystery box/中身の知れない箱|a price drop/値下がりの通知|a pre-order/予約注文|a return label/返品ラベル|a kindle/電子書籍|an echo/スマートスピーカー",
+  "search results/検索結果の海|price changes/価格の変動|delivery days/配送日の調整|review wars/レビュー合戦|sale days/セールの日々|cart purges/カートの整理|wish lists/ほしい物リストの山|tracking pages/追跡画面|coupon hunts/クーポン探し|midnight orders/深夜の注文",
+  "Storefronts/店頭はなく|Sales Staff/店員の声はなく|Crowds/行列はなく|Closing Time/閉店はなく|Paper Receipts/紙のレシートはなく|Cash/現金は使わず|Browsing by Foot/足で探さず|Price Tags in Hand/値札を手に取らず|A Store Visit/店へは行かず|Waiting Days/待つ日は少なく",
+  "A Sold-Out Shelf/売り切れに怯えない|A Real Storefront/実店舗を探さない|Shipping Fees/送料を計算しない|A Human Cashier/人間のレジに並ばない|The Weight of Bags/袋の重さを心配しない|A Closing Sale/閉店セールに惑わされない|Stock Shortage/在庫切れで店を回らない|A Price Tag/値札の付け替えを見ない|Tomorrow's Price/明日の価格を知らない|A Full Cart/カートを空にできない",
+  "the doorstep/玄関先で箱を受け取る|the tracking map/配送マップで車を追う|the review section/レビュー欄で真偽を測る|the sale countdown/セールの残り時間に追われる|the recommendation river/おすすめの川で流される|the cart page/カート画面で合計を見直す|the search results/検索結果の沼で沈む|the delivery notice/不在票の前で項垂れる|the prime day/プライムデーの波に乗る|the one-click button/ワンクリックの前で指が震える",
+  "a mountain of cardboard/段ボールだけが山と積まれる|a box within a box/箱の中に箱、その中に緩衝材|a huge box for one battery/電池一本に巨大な箱|my own review/自分のレビューに説得されて買う|a cart for tomorrow/カートは翌日の自分への宿題|a midnight order/深夜に買って朝に謝る|expiring points/ポイントの期限に追われて買う|the same book twice/同じ本を二冊買っていた|a gift to myself/自分宛てにギフト包装|the wrong address/実家に届いて母が驚く"
+],
 ];
