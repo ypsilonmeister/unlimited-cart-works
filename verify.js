@@ -36,20 +36,38 @@ function poem(k, v) {
 data.forEach((shop, k) => {
   const label = shop[0];
   check(`${label}: フィールド数 11（名前・英名・称号＋8節分）`, shop.length === 11, `actual=${shop.length}`);
-  // 全バリアント組合せで八節すべてが英日そろって生成できること（混合基数で全数え上げ）
+  // 生成チェック: 組合せ総数が上限以下なら全数え上げ、それを超えたら
+  // 「全候補を最低1回は使う生成」＋「決定的サンプリング」で代替する
   const counts = shop.slice(3).map((p) => p.split('|').length);
   const total = counts.reduce((a, b) => a * b, 1);
+  const FULL_LIMIT = 2000000;
   let bad = 0;
-  for (let n = 0; n < total; n++) {
-    let rest = n;
-    const v = counts.map((c) => { const r = rest % c; rest = Math.floor(rest / c); return r; });
+  const checkV = (v) => {
     const lines = poem(k, v);
     if (lines.length !== 8) bad++;
     for (const [en, ja] of lines) {
       if (!en || !ja || en.includes('undefined') || ja.includes('undefined')) bad++;
     }
+  };
+  if (total <= FULL_LIMIT) {
+    for (let n = 0; n < total; n++) {
+      let rest = n;
+      checkV(counts.map((c) => { const r = rest % c; rest = Math.floor(rest / c); return r; }));
+    }
+    check(`${label}: 全${total.toLocaleString()}通りの組合せで八節が生成できる（候補数 ${counts.join('/')}）`, bad === 0, bad ? `bad=${bad}` : '');
+  } else {
+    // 全候補カバレッジ: 各枠の各候補を最低1回使うベクトルで生成する
+    counts.forEach((c, j) => {
+      for (let idx = 0; idx < c; idx++) {
+        const v = Array(8).fill(0); v[j] = idx; checkV(v);
+      }
+    });
+    // 決定的サンプリング（mulberry32、種は店番号）で 2000 通り
+    let seed = 1234567 + k * 99991;
+    const rnd = () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    for (let n = 0; n < 2000; n++) checkV(counts.map((c) => Math.floor(rnd() * c)));
+    check(`${label}: 全候補カバレッジ＋サンプリング2,000通りで八節が生成できる（候補数 ${counts.join('/')}、組合せ総数 ${total.toLocaleString()}）`, bad === 0, bad ? `bad=${bad}` : '');
   }
-  check(`${label}: 全${total.toLocaleString()}通りの組合せで八節が生成できる（候補数 ${counts.join('/')}）`, bad === 0, bad ? `bad=${bad}` : '');
   // 重複候補の検出（同一フィールド内の完全重複は品質低下として落とす）
   let dup = 0;
   for (const part of shop.slice(3)) {
