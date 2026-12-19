@@ -83,3 +83,7 @@ verify.js は組合せ総数 2,000,000 通り以下の店だけ全数え上げ�
   機構も重ならないため差し替えず追加して10件にした（ENは笑いと対応するよう
   3件を微調整: Kirkland signature／receipt stamped／stranger on the card 等）。
   残りはドンキ／カルディ（みお）と成城石井／無印良品（かなめ）。
+- 2026-12-19 Round 1A: ドンキ／カルディ（みお分、W-582）を取り込み、両店とも
+  各枠10候補に到達。オチ2件×2店も差し替えず追加（みお自身も追加採用を推奨）。
+  ENの微調整は3件（spare yen at the register／A Cat Day Bag／cat-day bag display）。
+  残りは成城石井／無印良品（かなめ分）のみで、揃えば Round 1A 完了。
