@@ -87,3 +87,7 @@ verify.js は組合せ総数 2,000,000 通り以下の店だけ全数え上げ�
   各枠10候補に到達。オチ2件×2店も差し替えず追加（みお自身も追加採用を推奨）。
   ENの微調整は3件（spare yen at the register／A Cat Day Bag／cat-day bag display）。
   残りは成城石井／無印良品（かなめ分）のみで、揃えば Round 1A 完了。
+- 2026-12-19 Round 1A: 成城石井／無印良品（かなめ分、W-584）を取り込み、両店とも
+  各枠10候補に到達。**Round 1A は全8店で完了。** オチ2件×2店も差し替えず追加
+  （差し替え候補の指摘2件は不採用）。取り込み時の照合で、英日が逆転していた
+  2件のENをJA側に合わせて修正（a bag I could never throw away／no logo on the bag）。
