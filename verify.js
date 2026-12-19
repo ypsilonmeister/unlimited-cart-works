@@ -36,17 +36,27 @@ function poem(k, v) {
 data.forEach((shop, k) => {
   const label = shop[0];
   check(`${label}: フィールド数 11（名前・英名・称号＋8節分）`, shop.length === 11, `actual=${shop.length}`);
-  // 全バリアント組合せ（2^7 = 128通り）で八節すべてが英日そろって生成できること
+  // 全バリアント組合せで八節すべてが英日そろって生成できること（混合基数で全数え上げ）
+  const counts = shop.slice(3).map((p) => p.split('|').length);
+  const total = counts.reduce((a, b) => a * b, 1);
   let bad = 0;
-  for (let mask = 0; mask < 128; mask++) {
-    const v = Array.from({ length: 8 }, (_, j) => (mask >> j) & 1);
+  for (let n = 0; n < total; n++) {
+    let rest = n;
+    const v = counts.map((c) => { const r = rest % c; rest = Math.floor(rest / c); return r; });
     const lines = poem(k, v);
     if (lines.length !== 8) bad++;
     for (const [en, ja] of lines) {
       if (!en || !ja || en.includes('undefined') || ja.includes('undefined')) bad++;
     }
   }
-  check(`${label}: 全128通りの組合せで八節が生成できる`, bad === 0, bad ? `bad=${bad}` : '');
+  check(`${label}: 全${total.toLocaleString()}通りの組合せで八節が生成できる（候補数 ${counts.join('/')}）`, bad === 0, bad ? `bad=${bad}` : '');
+  // 重複候補の検出（同一フィールド内の完全重複は品質低下として落とす）
+  let dup = 0;
+  for (const part of shop.slice(3)) {
+    const vars = part.split('|');
+    if (new Set(vars).size !== vars.length) dup++;
+  }
+  check(`${label}: フィールド内に重複候補がない`, dup === 0, dup ? `dupFields=${dup}` : '');
 });
 
 // --- index.html の機能フック ---
@@ -59,6 +69,7 @@ check('編集ダイアログがある', html.includes('<dialog>') && html.includ
 check('固定（鍵）ボタンが生成される', html.includes('を固定'));
 check('行ごとの再抽選（↻）がある', html.includes('↻') && html.includes('を再抽選'));
 check('Undo の履歴スタックがある', html.includes('historyStack'));
+check('再抽選が候補数に応じて選ぶ（2候補前提の XOR でない）', html.includes("split('|').length") && !html.includes('^=1'));
 check('コピーが Clipboard API を使う', html.includes('navigator.clipboard.writeText'));
 check('PNG 保存が canvas で生成される', html.includes('toDataURL'));
 

@@ -34,7 +34,11 @@ const slots=[[0],[1,2],[3],[4],[5],[6],[7],[]]
 function randomize(j){
 let old=s.edits[j];delete s.edits[j]
 if(j===7){if(old)return; s.edits[7]=['So as I pray, Unlimited '+data[s.k][1]+' Works.','その体は、きっと'+data[s.k][0]+'で出来ていた　（'+data[s.k][2]+'）'];return}
-let p=slots[j];s.v[p[Math.floor(Math.random()*p.length)]]^=1
+const fields=slots[j]
+const field=fields[Math.floor(Math.random()*fields.length)]
+const count=data[s.k][3+field].split('|').length
+// 現在の候補を除いた等確率抽選（候補が2つ以上のときだけ差し替える）
+if(count>1)s.v[field]=(s.v[field]+1+Math.floor(Math.random()*(count-1)))%count
 }
 function button(parent,txt,fn){let el=document.createElement('button');el.textContent=txt;el.onclick=fn;parent.append(el);return el}
 function render(){
