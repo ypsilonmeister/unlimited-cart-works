@@ -80,16 +80,42 @@ data.forEach((shop, k) => {
 // --- index.html の機能フック ---
 const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
 check('index.html が data.js を読み込む', html.includes('<script src="data.js"></script>'));
-for (const id of ['shops', 'roll', 'undo', 'reset', 'copy', 'png', 'lines', 'title', 'seal']) {
+for (const id of ['shops', 'roll', 'undo', 'reset', 'copy', 'png', 'share', 'lines', 'title', 'seal']) {
   check(`要素 #${id} がある`, html.includes(`id="${id}"`));
 }
 check('編集ダイアログがある', html.includes('<dialog>') && html.includes('id="en"') && html.includes('id="ja"'));
 check('固定（鍵）ボタンが生成される', html.includes('を固定'));
 check('行ごとの再抽選（↻）がある', html.includes('↻') && html.includes('を再抽選'));
-check('Undo の履歴スタックがある', html.includes('historyStack'));
-check('再抽選が候補数に応じて選ぶ（2候補前提の XOR でない）', html.includes("split('|').length") && !html.includes('^=1'));
+check('chant-engine（submodule）を使う', html.includes('chant-engine/engine.js') && html.includes('chant-engine/adapters/cart.js') && html.includes('createChantEngine'));
+check('共有URLがある', html.includes('encodeShare') && html.includes('decodeShare'));
 check('コピーが Clipboard API を使う', html.includes('navigator.clipboard.writeText'));
 check('PNG 保存が canvas で生成される', html.includes('toDataURL'));
+
+// --- chant-engine との結合（submodule がある場合のみ） ---
+const enginePath = path.join(__dirname, 'chant-engine', 'engine.js');
+const adapterPath = path.join(__dirname, 'chant-engine', 'adapters', 'cart.js');
+if (fs.existsSync(enginePath) && fs.existsSync(adapterPath)) {
+  const { createChantEngine } = require(enginePath);
+  const { cartConfig } = require(adapterPath);
+  check('エンジンの現在回避は厳密方式（現在を除く等確率）', fs.readFileSync(enginePath, 'utf8').includes('厳密に除いた'));
+  let bad = 0, total = 0;
+  data.forEach((shop, k) => {
+    const counts = shop.slice(3).map((p) => p.split('|').length);
+    counts.forEach((c, j) => {
+      for (let idx = 0; idx < c; idx++) {
+        const v = Array(8).fill(0); v[j] = idx;
+        const e = createChantEngine(cartConfig(data, {}));
+        if (!e.decodeShare('v1.' + k + '.' + v.join(','))) { bad++; continue; }
+        total++;
+        const lines = e.getLines();
+        if (lines.length !== 8 || JSON.stringify(lines) !== JSON.stringify(poem(k, v))) bad++;
+      }
+    });
+  });
+  check(`エンジン経由の生成が現行 poem() と一致（全候補カバレッジ ${total}件）`, bad === 0, bad ? `bad=${bad}` : '');
+} else {
+  check('chant-engine submodule がある（結合検証のため要チェックアウト）', false, 'submodule 未取得');
+}
 
 console.log(failures === 0 ? '\nALL PASS' : `\n${failures} FAILURES`);
 process.exit(failures === 0 ? 0 : 1);

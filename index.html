@@ -8,72 +8,58 @@
 <label>01　召喚する店を選ぶ</label><div id="shops"></div>
 <button id="roll">✧　詠唱を生成</button><div class="pair"><button id="undo">ひとつ戻す</button><button id="reset">初期詠唱に戻す</button></div>
 <p>本文を押して英日を編集。右の鍵で行を固定し、↻ でその行だけ再抽選できます。</p>
-<label>02　詠唱を持ち帰る</label><div class="pair"><button id="copy">全文コピー</button><button id="png">PNG 保存</button></div>
-<p>非公式パロディ作品 ｜ 全八騎（店の切替で固定解除）<br>編集内容はページを閉じると消えます。</p></aside>
+<label>02　詠唱を持ち帰る</label><div class="pair"><button id="copy">全文コピー</button><button id="png">PNG 保存</button></div><button id="share" style="width:100%;margin-top:8px">共有URLをコピー</button>
+<p>非公式パロディ作品 ｜ 全八騎（店の切替で固定解除）<br>編集内容はページを閉じると消えます。共有URLは候補の並びだけを表し、固定・編集は含まれません。</p></aside>
 <article><header><span>聖買戦争　/　詠唱明細</span><span id="seal"></span></header><h2 id="title"></h2><div id="lines"></div><footer><div class="barcode"></div>合計　八節　税込</footer></article></main>
 <dialog><form><strong>詠唱を編集</strong><label for="en">English</label><input id="en" required maxlength="110"><label for="ja">日本語</label><input id="ja" required maxlength="60"><div class="pair"><button type="button" id="cancel">取消</button><button>反映して固定</button></div></form></dialog><div id="msg" role="status"></div>
 <script src="data.js"></script>
+<script src="chant-engine/engine.js?v=1"></script>
+<script src="chant-engine/adapters/cart.js?v=1"></script>
 <script>
-const $=s=>document.querySelector(s),historyStack=[]
-let s,idx,timer
-function choose(k){s={k,v:Array(8).fill(0),locks:{},edits:{}}}
-function save(){historyStack.push(JSON.stringify(s));if(historyStack.length>50)historyStack.shift()}
-function poem(){
-const [n,e,t,...parts]=data[s.k],[[a],[b,B],[c,C],[d,D],[f,F],[g,G],[h,H],[i,I]]=parts.map((p,j)=>p.split('|')[s.v[j]].split('/'))
-return [
-['I am the bone of my '+a+'.','体は'+n+'で出来ている'],
-[b+' is my body, and '+c+' is my blood.','血潮は'+B+'で　心は'+C],
-['I have seen over a thousand '+d+'.','幾たびの'+D+'を越えて不敗'],
-['Unknown to '+f+',','ただの一度も'+F],
-['Nor known to '+g+'.','ただの一度も'+G],
-['Have endured '+h+' to fill my cart.','彼の者は常に独り　'+H],
-['Yet, these hands will never hold '+i+'.','故に、'+I],
-['So as I pray, Unlimited '+e+' Works.','その体は、きっと'+n+'で出来ていた']
-].map((p,j)=>s.edits[j]||p)}
-const slots=[[0],[1,2],[3],[4],[5],[6],[7],[]]
-function randomize(j){
-let old=s.edits[j];delete s.edits[j]
-if(j===7){if(old)return; s.edits[7]=['So as I pray, Unlimited '+data[s.k][1]+' Works.','その体は、きっと'+data[s.k][0]+'で出来ていた　（'+data[s.k][2]+'）'];return}
-const fields=slots[j]
-const field=fields[Math.floor(Math.random()*fields.length)]
-const count=data[s.k][3+field].split('|').length
-// 現在の候補を除いた等確率抽選（候補が2つ以上のときだけ差し替える）
-if(count>1)s.v[field]=(s.v[field]+1+Math.floor(Math.random()*(count-1)))%count
-}
+// 状態管理・抽選は chant-engine（submodule）に委譲し、このファイルは画面とPNGだけを持つ
+const $=s=>document.querySelector(s)
+const engine=ChantEngine.createChantEngine(CartAdapter.cartConfig(data,{}))
+let idx,timer
+function poem(){return engine.getLines()}
 function button(parent,txt,fn){let el=document.createElement('button');el.textContent=txt;el.onclick=fn;parent.append(el);return el}
 function render(){
-const [name,en,title]=data[s.k]
-$('#seal').textContent=name;$('#title').textContent=title;$('#undo').disabled=!historyStack.length
+const st=engine.getState(),[name,en,title]=data[Number(st.packId)]
+$('#seal').textContent=name;$('#title').textContent=title;$('#undo').disabled=!engine.historyLength()
 $('#shops').replaceChildren()
-data.forEach(([n],k)=>button($('#shops'),n,()=>{if(k===s.k)return;save();choose(k);render()}).setAttribute('aria-pressed',s.k===k))
+data.forEach(([n],k)=>button($('#shops'),n,()=>{if(String(k)===st.packId)return;engine.setPack(String(k));render()}).setAttribute('aria-pressed',String(k)===st.packId))
 $('#lines').replaceChildren()
 poem().forEach(([e,j],i)=>{
 let row=document.createElement('div');row.className='row';$('#lines').append(row)
 let line=button(row,'――'+j,()=>{idx=i;$('#en').value=e;$('#ja').value=j;$('dialog').showModal()});line.className='line'
 let it=document.createElement('i');it.textContent=e;line.prepend(it)
-let lock=button(row,'',()=>{save();s.locks[i]=!s.locks[i];render()})
-lock.setAttribute('aria-pressed',!!s.locks[i]);lock.setAttribute('aria-label','第'+(i+1)+'節を固定')
-lock.innerHTML='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0'+(s.locks[i]?'v3':'')+'M12 14v3"/></svg>'
-let redo=button(row,'↻',()=>{save();randomize(i);render()});redo.disabled=!!s.locks[i];redo.setAttribute('aria-label','第'+(i+1)+'節を再抽選')
+let lock=button(row,'',()=>{engine.toggleLock(i);render()})
+lock.setAttribute('aria-pressed',!!st.locks[i]);lock.setAttribute('aria-label','第'+(i+1)+'節を固定')
+lock.innerHTML='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0'+(st.locks[i]?'v3':'')+'M12 14v3"/></svg>'
+let redo=button(row,'↻',()=>{engine.rollUnit(i);render()});redo.disabled=!!st.locks[i];redo.setAttribute('aria-label','第'+(i+1)+'節を再抽選')
 })
-$('#roll').disabled=slots.every((_,i)=>s.locks[i])
+$('#roll').disabled=st.locks.every(Boolean)
 }
-$('#roll').onclick=()=>{save();let free=slots.map((_,i)=>i).filter(i=>!s.locks[i]),pick=free.filter(()=>Math.random()<.5);(pick.length?pick:[free[Math.floor(Math.random()*free.length)]]).forEach(randomize);render()}
-$('#undo').onclick=()=>{s=JSON.parse(historyStack.pop());render()}
-$('#reset').onclick=()=>{save();choose(s.k);render()}
+$('#roll').onclick=()=>{engine.rollAll();render()}
+$('#undo').onclick=()=>{engine.undo();render()}
+$('#reset').onclick=()=>{engine.reset();render()}
 $('#cancel').onclick=()=>$('dialog').close()
-$('form').onsubmit=ev=>{ev.preventDefault();let pair=[$('#en').value.trim(),$('#ja').value.trim()];if(!pair.every(Boolean))return;save();s.edits[idx]=pair;s.locks[idx]=true;$('dialog').close();render()}
+$('form').onsubmit=ev=>{ev.preventDefault();let pair=[$('#en').value.trim(),$('#ja').value.trim()];if(!pair.every(Boolean))return;engine.setEdit(idx,pair);$('dialog').close();render()}
 function msg(t){clearTimeout(timer);$('#msg').textContent=t;timer=setTimeout(()=>$('#msg').textContent='',2300)}
-$('#copy').onclick=async()=>{let str=poem().map(([a,b])=>a+'\n――'+b).join('\n\n')
+$('#copy').onclick=async()=>{let str=engine.getCopyText()
 try{await navigator.clipboard.writeText(str)}catch{let t=document.createElement('textarea');document.body.append(t);t.value=str;t.select();let ok=document.execCommand('copy');if(!ok)return msg('下の欄からコピーしてください');t.remove()}msg('八節をコピーしました')}
+$('#share').onclick=async()=>{let url=location.origin+location.pathname+'#s='+engine.encodeShare()
+try{await navigator.clipboard.writeText(url)}catch{let t=document.createElement('textarea');document.body.append(t);t.value=url;t.select();let ok=document.execCommand('copy');if(!ok)return msg('共有URLのコピーに失敗しました');t.remove()}msg('共有URLをコピーしました')}
 $('#png').onclick=()=>{
+let st=engine.getState()
 let c=document.createElement('canvas');c.width=1200;c.height=1560;let x=c.getContext('2d')
 x.fillStyle='#fbf5e6';x.fillRect(0,0,1200,1560)
 function write(t,y,font,color){x.fillStyle=color;x.font=font;x.fillText(t,72,y,1056)}
 write('聖 買 戦 争    /    U N L I M I T E D   C A R T   W O R K S',86,'26px sans-serif','#776549')
-write(data[s.k][2]+'　｜　'+data[s.k][0],175,'bold 56px serif','#982f21')
+write(data[Number(st.packId)][2]+'　｜　'+data[Number(st.packId)][0],175,'bold 56px serif','#982f21')
 poem().forEach(([a,b],i)=>{let y=226+i*158;x.fillStyle='#c4baa9';x.fillRect(72,y,1056,2)
 write(a,y+58,'italic 34px Georgia,serif','#675b4c');write('――'+b,y+117,'bold 38px serif',i===7?'#982f21':'#231f1b')})
-let a=document.createElement('a');a.download=data[s.k][1]+'-Works.png';a.href=c.toDataURL();a.click()}
-choose(0);render()
+let a=document.createElement('a');a.download=data[Number(st.packId)][1]+'-Works.png';a.href=c.toDataURL();a.click()}
+function applyShare(){let m=location.hash.match(/#s=(.+)$/);if(m&&engine.decodeShare(m[1]))return true;return false}
+window.addEventListener('hashchange',()=>{if(applyShare())render()})
+applyShare();render()
 </script></html>

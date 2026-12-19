@@ -36,9 +36,10 @@ https://ypsilonmeister.github.io/unlimited-cart-works/
 
 | ファイル | 内容 |
 |---|---|
-| `index.html` | 画面とロジック（フレームワークなし、単体で動作） |
+| `index.html` | 画面とPNG（フレームワークなし）。状態管理・抽選は chant-engine に委譲 |
 | `data.js` | 語彙データ（8店 × 称号＋8節分の英日ペア） |
-| `verify.js` | 語彙データと機能フックの検証スクリプト |
+| `chant-engine/` | 詠唱ジェネレーター共有コア（git submodule: [chant-engine](https://github.com/ypsilonmeister/chant-engine)）。共有URLもここから得ている |
+| `verify.js` | 語彙データと機能フック、エンジン結合の検証スクリプト（submodule のチェックアウトが必要） |
 
 ## 検証
 
