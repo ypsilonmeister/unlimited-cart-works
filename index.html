@@ -1,0 +1,75 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>聖買戦争 ｜ Unlimited Cart Works</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 30%,#303538,#141718 70%);color:#eee9dd;font:15px system-ui;min-height:100vh}main{max-width:1060px;margin:auto;padding:34px 24px;display:grid;grid-template-columns:300px 1fr;gap:48px}h1,h2,.line{font-family:Georgia,"Yu Mincho","Noto Serif CJK JP",serif}h1{font-size:42px;letter-spacing:.12em;margin:0}small,label,footer{font:12px monospace;letter-spacing:.09em;color:#d5b886}label{display:block;margin:28px 0 12px}button,input{font:inherit;color:inherit;background:transparent;border:1px solid #ffffff38;border-radius:5px;padding:11px;cursor:pointer}button:hover{background:#ffffff16}button:disabled{opacity:.42;cursor:default}#shops,.pair{display:grid;grid-template-columns:1fr 1fr;gap:7px}#shops button[aria-pressed=true]{background:#e6c99a;color:#191919;border-color:#e6c99a;font-weight:bold}#roll{width:100%;margin:20px 0 9px;background:#af3529;font-size:18px;font-weight:bold;color:white;letter-spacing:.1em}p{line-height:1.8;font-size:13px;color:#b8b9b7}article{color:#252320;background:#faf5e7;padding:26px 6% 32px;box-shadow:0 12px 36px #0006;position:relative}article:after{position:absolute;content:"";left:0;bottom:-9px;width:100%;height:10px;background:linear-gradient(135deg,#faf5e7 49%,transparent 50%) 0 0/18px 100%,linear-gradient(225deg,#faf5e7 49%,transparent 50%) 0 0/18px 100%}header,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{color:#685e50;font:12px monospace;letter-spacing:.1em}h2{font-size:clamp(21px,3vw,32px);margin:9px 0 16px;letter-spacing:.05em}#seal{font:bold 18px serif;transform:rotate(-9deg);border:3px double;padding:6px;color:#ad3223}header{border-bottom:2px solid;padding-bottom:12px}.row{border-top:1px dashed #b9af9b;padding:6px 0;gap:4px}.row button{border:0;color:#786d5a;padding:6px}.row button:hover,.row button[aria-pressed=true]{background:#eadcc6;color:#a32d20}.row .line{text-align:left;flex:1;color:#211f1c;overflow-wrap:anywhere;line-height:1.6;font-size:16px}.line i{display:block;color:#675b4c;font:italic 15px/1.4 Georgia,serif}.row:last-child .line,.row:last-child i{color:#a32d20;font-weight:bold}footer{border-top:2px solid;margin-top:6px;padding-top:18px}.barcode{height:28px;width:120px;background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 5px,#222 5px 6px,transparent 6px 8px,#222 8px 12px,transparent 12px 14px,#222 14px 15px,transparent 15px 19px)}dialog{width:min(480px,95%);background:#24292a;color:white;border:1px solid #aaa;padding:24px}dialog::backdrop{background:#0009}input{width:100%;cursor:text;margin-bottom:15px}#msg{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#171717;color:white;padding:12px;z-index:4}#msg:empty{display:none}svg{display:block;width:18px;height:18px}summary{cursor:pointer}details{margin-top:14px}
+@media(max-width:800px){main{display:block;padding:16px 12px 34px}article{margin-top:18px;padding:18px 12px}h1{font-size:29px}label{margin:15px 0 8px}#shops{grid-template-columns:repeat(4,1fr)}#shops button{padding:10px 0;font-size:12px}#roll{margin-top:12px}.pair button{padding:8px;font-size:14px}.row .line{font-size:14px}.line i{font-size:13px}.row{gap:0}.row button{padding:6px 4px}p{margin:8px 0}}
+</style>
+<main><aside><small>UNLIMITED CART WORKS</small><h1>聖買戦争</h1>
+<label>01　召喚する店を選ぶ</label><div id="shops"></div>
+<button id="roll">✧　詠唱を生成</button><div class="pair"><button id="undo">ひとつ戻す</button><button id="reset">初期詠唱に戻す</button></div>
+<p>本文を押して英日を編集。右の鍵で行を固定し、↻ でその行だけ再抽選できます。</p>
+<label>02　詠唱を持ち帰る</label><div class="pair"><button id="copy">全文コピー</button><button id="png">PNG 保存</button></div>
+<p>非公式パロディ作品 ｜ 全八騎（店の切替で固定解除）<br>編集内容はページを閉じると消えます。</p></aside>
+<article><header><span>聖買戦争　/　詠唱明細</span><span id="seal"></span></header><h2 id="title"></h2><div id="lines"></div><footer><div class="barcode"></div>合計　八節　税込</footer></article></main>
+<dialog><form><strong>詠唱を編集</strong><label for="en">English</label><input id="en" required maxlength="110"><label for="ja">日本語</label><input id="ja" required maxlength="60"><div class="pair"><button type="button" id="cancel">取消</button><button>反映して固定</button></div></form></dialog><div id="msg" role="status"></div>
+<script src="data.js"></script>
+<script>
+const $=s=>document.querySelector(s),historyStack=[]
+let s,idx,timer
+function choose(k){s={k,v:Array(8).fill(0),locks:{},edits:{}}}
+function save(){historyStack.push(JSON.stringify(s));if(historyStack.length>50)historyStack.shift()}
+function poem(){
+const [n,e,t,...parts]=data[s.k],[[a],[b,B],[c,C],[d,D],[f,F],[g,G],[h,H],[i,I]]=parts.map((p,j)=>p.split('|')[s.v[j]].split('/'))
+return [
+['I am the bone of my '+a+'.','体は'+n+'で出来ている'],
+[b+' is my body, and '+c+' is my blood.','血潮は'+B+'で　心は'+C],
+['I have seen over a thousand '+d+'.','幾たびの'+D+'を越えて不敗'],
+['Unknown to '+f+',','ただの一度も'+F],
+['Nor known to '+g+'.','ただの一度も'+G],
+['Have endured '+h+' to fill my cart.','彼の者は常に独り　'+H],
+['Yet, these hands will never hold '+i+'.','故に、'+I],
+['So as I pray, Unlimited '+e+' Works.','その体は、きっと'+n+'で出来ていた']
+].map((p,j)=>s.edits[j]||p)}
+const slots=[[0],[1,2],[3],[4],[5],[6],[7],[]]
+function randomize(j){
+let old=s.edits[j];delete s.edits[j]
+if(j===7){if(old)return; s.edits[7]=['So as I pray, Unlimited '+data[s.k][1]+' Works.','その体は、きっと'+data[s.k][0]+'で出来ていた　（'+data[s.k][2]+'）'];return}
+let p=slots[j];s.v[p[Math.floor(Math.random()*p.length)]]^=1
+}
+function button(parent,txt,fn){let el=document.createElement('button');el.textContent=txt;el.onclick=fn;parent.append(el);return el}
+function render(){
+const [name,en,title]=data[s.k]
+$('#seal').textContent=name;$('#title').textContent=title;$('#undo').disabled=!historyStack.length
+$('#shops').replaceChildren()
+data.forEach(([n],k)=>button($('#shops'),n,()=>{if(k===s.k)return;save();choose(k);render()}).setAttribute('aria-pressed',s.k===k))
+$('#lines').replaceChildren()
+poem().forEach(([e,j],i)=>{
+let row=document.createElement('div');row.className='row';$('#lines').append(row)
+let line=button(row,'――'+j,()=>{idx=i;$('#en').value=e;$('#ja').value=j;$('dialog').showModal()});line.className='line'
+let it=document.createElement('i');it.textContent=e;line.prepend(it)
+let lock=button(row,'',()=>{save();s.locks[i]=!s.locks[i];render()})
+lock.setAttribute('aria-pressed',!!s.locks[i]);lock.setAttribute('aria-label','第'+(i+1)+'節を固定')
+lock.innerHTML='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0'+(s.locks[i]?'v3':'')+'M12 14v3"/></svg>'
+let redo=button(row,'↻',()=>{save();randomize(i);render()});redo.disabled=!!s.locks[i];redo.setAttribute('aria-label','第'+(i+1)+'節を再抽選')
+})
+$('#roll').disabled=slots.every((_,i)=>s.locks[i])
+}
+$('#roll').onclick=()=>{save();let free=slots.map((_,i)=>i).filter(i=>!s.locks[i]),pick=free.filter(()=>Math.random()<.5);(pick.length?pick:[free[Math.floor(Math.random()*free.length)]]).forEach(randomize);render()}
+$('#undo').onclick=()=>{s=JSON.parse(historyStack.pop());render()}
+$('#reset').onclick=()=>{save();choose(s.k);render()}
+$('#cancel').onclick=()=>$('dialog').close()
+$('form').onsubmit=ev=>{ev.preventDefault();let pair=[$('#en').value.trim(),$('#ja').value.trim()];if(!pair.every(Boolean))return;save();s.edits[idx]=pair;s.locks[idx]=true;$('dialog').close();render()}
+function msg(t){clearTimeout(timer);$('#msg').textContent=t;timer=setTimeout(()=>$('#msg').textContent='',2300)}
+$('#copy').onclick=async()=>{let str=poem().map(([a,b])=>a+'\n――'+b).join('\n\n')
+try{await navigator.clipboard.writeText(str)}catch{let t=document.createElement('textarea');document.body.append(t);t.value=str;t.select();let ok=document.execCommand('copy');if(!ok)return msg('下の欄からコピーしてください');t.remove()}msg('八節をコピーしました')}
+$('#png').onclick=()=>{
+let c=document.createElement('canvas');c.width=1200;c.height=1560;let x=c.getContext('2d')
+x.fillStyle='#fbf5e6';x.fillRect(0,0,1200,1560)
+function write(t,y,font,color){x.fillStyle=color;x.font=font;x.fillText(t,72,y,1056)}
+write('聖 買 戦 争    /    U N L I M I T E D   C A R T   W O R K S',86,'26px sans-serif','#776549')
+write(data[s.k][2]+'　｜　'+data[s.k][0],175,'bold 56px serif','#982f21')
+poem().forEach(([a,b],i)=>{let y=226+i*158;x.fillStyle='#c4baa9';x.fillRect(72,y,1056,2)
+write(a,y+58,'italic 34px Georgia,serif','#675b4c');write('――'+b,y+117,'bold 38px serif',i===7?'#982f21':'#231f1b')})
+let a=document.createElement('a');a.download=data[s.k][1]+'-Works.png';a.href=c.toDataURL();a.click()}
+choose(0);render()
+</script></html>
