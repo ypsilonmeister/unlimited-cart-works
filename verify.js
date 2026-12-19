@@ -80,7 +80,7 @@ data.forEach((shop, k) => {
 // --- index.html の機能フック ---
 const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
 check('index.html が data.js を読み込む', html.includes('<script src="data.js"></script>'));
-for (const id of ['shops', 'roll', 'undo', 'reset', 'copy', 'png', 'share', 'lines', 'title', 'seal']) {
+for (const id of ['shops', 'roll', 'undo', 'reset', 'copy', 'png', 'share', 'roll2', 'lines', 'title', 'seal']) {
   check(`要素 #${id} がある`, html.includes(`id="${id}"`));
 }
 check('編集ダイアログがある', html.includes('<dialog>') && html.includes('id="en"') && html.includes('id="ja"'));
