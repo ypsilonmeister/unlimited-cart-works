@@ -415,6 +415,32 @@ const data=[
   "the call/コールの順番で喉が震える|the vegetable mountain/ヤサイの山を崩さずに掘る|the garlic question/「ニンニク入れますか」に即答する|tenchi-gaeshi/天地返しで麺とヤサイを入れ替える|the pork slab/豚の塊に箸を入れて震える|the lot's pace/ロットの速度に食らいつく|the steam/湯気の向こうで店主と目が合う|the last moyashi/最後のもやし一本まで拾う|the counter silence/無言のカウンターで汗を拭う|the giant bowl/丼の底を見て小さく頷く",
   "a full mashimashi/全マシを頼んで、自分の限界もマシマシになった|the call/コールは完璧だったのに、箸が進まない|the vegetable tower/ヤサイの山に登頂し、麺に辿り着けない|a pork mountain/豚が二枚のはずが、数えたら四枚あった|the lot/隣のロットより先に食べ終えて、なぜか誇らしい|garlic forever/明日の会議のことは、ニンニクの後で考える|the closed sign/臨時休業の貼り紙の前で、三度見して帰る|an empty stomach/朝から何も食べずに来た自分を、途中で恨む|the giant bowl/食べ終えた丼を置く音が、今日一番大きい|tenchi-gaeshi/天地返しに失敗して、机上が小さな戦場"
 ],
+[
+  "吉村家",
+  "YOSHIMURAYA",
+  "無限の家系",
+  "smoked chashu|chicken oil|Sakai noodles|plastic meal ticket|spinach bundle|gyoja garlic|tobanjan jar|rice bowl|crisp nori sheet|ramen vinegar",
+  "Tonkotsu shoyu/豚骨醤油|Sakai short noodles/酒井製麺の短麺|Golden chicken oil/黄金の鶏油|Smoked pork slice/燻製チャーシュー|Green spinach/ほうれん草|Thick soy tare/キレのある醤油ダレ|Gyoja garlic/行者ニンニク|Toasted nori/香り立つ海苔|Cracked sesame/ミル入り胡麻|Green chili/青唐辛子",
+  "a firm-noodle call/麺硬めのコール|rich broth/味濃いめの醤油|extra chicken oil/油多めの膜|steaming white rice/湯気の立つライス|a dollop of tobanjan/豆板醤のひとさじ|pickled ginger strips/刻みしょうが|fried garlic chips/ガーリックチップ|a splash of vinegar/ラーメン酢の雫|the blue signboard/青い看板の誇り|the smoky roast aroma/燻製の香り",
+  "founder-shop queues/総本山の行列|customization calls/好みのコール|batch seatings/入れ替え制の入店|nori-wrapped bites/海苔巻きライス|garlic refills/行者ニンニクの補給|meal-ticket drops/食券の着丼待ち|moving relocations/横浜から平沼橋へ|noodle-boiling baskets/テボで上がる湯切り|shoyu-stained aprons/醤油香る厨房|midnight cravings/家系を求める夜",
+  "Soft Default/柔めだけでは終わらず|Dry Rice/白飯を素では食べず|Plain Broth/無調整のままでは済まず|Thin Nori/薄い海苔には妥協せず|Un-smoked Pork/燻製なき肉は選ばず|Single Seasoning/卓上の一種で止まらず|Light Oil/鶏油の膜は途切れず|Long Noodles/短め以外の麺は望まず|Empty Counters/卓上の瓶に隙間はなく|Quiet Queues/開店前から列は途切れず",
+  "Skipping Rice/ライスを頼み忘れない|Forgetting the Call/好みを言い淀まない|Mild Garlic/行者ニンニクを控えない|Leaving Spinach/ほうれん草を一本も残さない|Cold Bowls/どんぶりの湯気を逃がさない|Dry Nori Sheets/海苔を汁に浸さずにはおかない|Single Visits/総本山を一度で終わらせない|Skipping Vinegar/終盤の酢を忘れない|Ignoring the Chips/ニンニクチップを素通りしない|Leaving Early/半分入れ替えの合図を聞き逃さない",
+  "the Hiranumabashi line/平沼橋の列で好みを唱える|the row of condiment jars/卓上の九種で配合を試す|the plastic ticket row/カウンターで食券を並べる|the steaming rice bowl/豆板醤を乗せた海苔で飯を巻く|the first sip of soy broth/鶏油の膜を割って醤油を浴びる|the chorus of calls/硬め濃いめ多めの唱和に続く|the smoked pork slice/燻製の香りで白飯をかき込む|the sesame mill/胡麻ミルを回して器を染める|the vinegar finish/最後の数口に酢を垂らす|the blue awning/青い看板の下で列の進みを測る",
+  "a plain bowl of rice/海苔と豆板醤を前にして、白飯だけ主役になった|a quiet breath home/行者ニンニクを盛った帰り道、電車で誰も隣に座らない|a single visit rule/移転先まで追いかけて、結局また同じ硬め濃いめ多め|a cup of broth left/塩分を気にして薄めを頼んだのに、ライスで全部回収した|a clean table edge/卓上調味料が多すぎて、どれを使ったか自分でも忘れた|a shy customization/列で三十分練習したのに、いざ聞かれて「普通で」と出た|an empty ticket hand/青唐辛子まで試した瞬間、家系の地図が頭で書き換わった|a light dinner tonight/「ラーメン並」のつもりで座って、気づけば海苔増し味玉ライス|a brief noodle length/酒井製麺が短すぎて、すするより噛む方が先に終わった|a calm shop entrance/総本山で半分まとめて入れ替え、まるで出陣前の点呼だった"
+],
+[
+  "大勝軒",
+  "TAISHOKEN",
+  "無限のもりそば",
+  "special morisoba|sweet-sour broth|homemade thick noodles|soup-wari pot|bamboo colander|founder portrait|white apron|narutomaki slice|hard-boiled egg|Higashi-Ikebukuro sign",
+  "Homemade noodles/自家製中太麺|Sweet-sour dipping soup/甘酸っぱい醤油つけ汁|Three hundred grams/並で三百グラム超|Classic narutomaki/昔ながらのナルト|Tender shoulder pork/ホロホロのチャーシュー|Simmered bamboo shoots/味の染みたメンマ|Boiled half egg/茹で玉子の半分|Clear dashi broth/割りスープの旨味|Chopped scallions/刻みネギの香り|A touch of chili/一味のピリッとした余韻",
+  "the origin of tsukemen/つけ麺元祖の誇り|the founder's smile/山岸一雄の笑顔|a generous mound/惜しまぬ麺量|sweet and tangy broth/甘辛酸のつけ汁|a warm soup-wari/〆のスープ割り|the spirit of hospitality/腹一杯にする心意気|noren lineage/暖簾分けの系譜|old Tokyo nostalgia/昭和三十六年の面影|smooth wheat sheen/つるつる光る麺肌|the Higashi-Ikebukuro breeze/東池袋の風",
+  "giant noodle mounds/山盛りの麺丼|bowl refills of broth/割りスープのお代わり|apprentice lineages/弟子たちの暖簾|reopening queues/復活を待つ行列|sweet-sour sips/甘辛酸のひと口|chilled rinses/冷水で締めた麺|heaping specials/特製もりそばの器|summer cravings/夏にもりそばを求める日|winter warm bowls/冬の中華そばの湯気|generations of fans/世代を越えた常連",
+  "Tiny Portions/少食向けの盛りはなく|Bitter Broth/とがった苦味に走らず|Small Bowls/丼は小さく収まらず|Closed Doors/暖簾の灯りは消えず|Dry Finishes/割りスープなしで終わらず|Short History/元祖の歩みは浅くなく|Fancy Garnishes/飾りだけの具は載せず|Stingy Hands/麺を量る手は惜しまず|Cold Endings/冷たいままでは締めず|One Single Branch/一つの看板では収まらず",
+  "Skipping Soup-wari/スープ割りを断らない|Half-full Stomachs/客を腹八分で帰さない|Forgetting the Origin/特製もりそばを忘れない|Ignoring the Egg/半熟ではない玉子を外さない|Frowning at Weight/並盛りの重さに怯まない|Dropping the Smile/ラーメンの神様の笑顔を忘れない|Thinning the Lineage/東池袋の系譜を絶やさない|Wasting a Strand/丼の底の一本も残さない|Rushing the Rinse/麺の艶を損なわない|Missing the Vinegar/つけ汁の酸味を見失わない",
+  "the mound of morisoba/特製もりそばの山に箸を沈める|the soup-wari counter/空いたつけ汁に割りスープを注ぐ|the portrait on the wall/笑顔の写真に見守られ麺をすする|the sweet-sour steam/甘辛酸の湯気で鼻腔を満たす|the chilled noodle gloss/水切りした艶やかな麺を束ねる|the naruto slice/ナルトの渦を眺めながらひと息つく|the big ceramic bowl/大盛りの重みを両手で受け止める|the line in Minami-Ikebukuro/南池袋の行列で胃袋を空ける|the classic broth sip/割り後の丼を抱えて最後の一滴を飲む|the disciples' sign/系譜の暖簾をくぐって原点を確かめる",
+  "a light snack at lunch/「並」を頼んだはずなのに、他店の大盛りが着丼した|a dry soup bowl/麺を食べ終えて満腹なのに、スープ割りで第二章が始まる|a tiny bowl of ramen/「量も味のうち」という言葉を、胃袋が三十分かけて理解した|an empty appetite left/特製もりそば大盛りに挑み、帰りの階段で重力を感じた|a single origin map/「大勝軒」を調べていたら、暖簾分けの系譜図で一日が溶けた|a quiet soup finish/割りスープを足したら、気づけば中華そば一杯分になっていた|a stern founder face/壁の笑顔があまりに優しくて、残さず食べる使命感に燃える|a trendy thick dip/濃厚魚介に慣れた舌が、元祖の甘辛酸で昭和にタイムスリップ|a small portion habit/初めて並を食べた日、「小盛り」の意味を深く学んだ|a brief revival wait/旧店の場所を語っている間に、新店の列が二十人進んでいた"
+],
 ];
 
 // 大項目（2026-12-22 ゆうや決定で新設）。傘の名前は「聖〇戦争」で、
@@ -424,4 +450,4 @@ const categories=[
   {id:'men',label:'麺',title:'聖麺戦争',sub:'UNLIMITED NOODLE WORKS',pngHead:'聖 麺 戦 争    /    U N L I M I T E D   N O O D L E   W O R K S',receipt:'食券明細',footer:'合計　八節　替玉不可',mixId:'yaminabe-men',mixName:'闇鍋（麺の混合）'},
 ];
 // 店の大項目。ここに無い店は 'shop' 扱い。
-const packCat={'一蘭':'men','ラーメン二郎':'men'};
+const packCat={'一蘭':'men','ラーメン二郎':'men','吉村家':'men','大勝軒':'men'};
