@@ -389,4 +389,17 @@ const data=[
   "the paint chip wall/色見本の前で壁の色を三度変える|the lumber aisle/木材売場で反りのない一本を選ぶ|the flatbed cart/大型台車で資材館を往復する|the wallpaper samples/壁紙見本を窓辺の光で比べる|the screen mesh roll/網戸の網を巻き尺で確かめる|the tension post kit/突っ張り柱で天井の高さを測り直す|the storage aisle/収納ボックスを棚の奥行と照らす|the tool rental desk/工具貸出の受付で電動工具を借りる|the stud finder/下地探しの針を壁に刺す|the aisle number/売場番号を頼りに通路を探す",
   "a wall I can leave alone/原状回復の材料が、改装の材料より多い|a lie-in on Saturday/開店前の駐車場で、同志と目が合う|a single trip home/一日三度目の来店、店員に会釈で通じる|a screen the cat ignores/網戸を張り替えたら、猫の爪とぎが新しくなった|the color on the swatch/色見本の「朝霧」、塗ったら普通の灰色|a stud on the first try/下地探しの針の穴が、ネジ穴より多い|a yard free of weeds/防草シートを敷いた庭、シートの上で草が育つ|the moment after the masking/養生テープを剥がす瞬間だけ完成の顔をする|a hole that needs drilling/電動ドリルを買い、穴を開ける場所を探して歩く|a quiet Sunday morning/日曜九時、隣家と同時にインパクトが鳴る",
 ],
+[
+  "一蘭",
+  "ICHIRAN",
+  "無限の麺",
+  "tonkotsu broth|thin straight noodles|red secret sauce|order sheet|bamboo blind|flavor concentration booth|kaedama ticket|rising steam|ceramic spoon|chashu slice",
+  "Noodles/麺|Tonkotsu Broth/豚骨スープ|Thin Noodles/細麺|Chashu/チャーシュー|Wood Ear Mushrooms/きくらげ|Green Onions/青ねぎ|Secret Sauce/秘伝のたれ|Extra Noodles/替玉|Salted Half-Boiled Egg/半熟塩ゆでたまご|Steam/湯気",
+  "Tonkotsu/豚骨|Steam/湯気|Pork Fat/背脂|Garlic/にんにく|Red Secret Sauce/赤い秘伝のたれ|Soup Foam/スープの泡|Broth Aroma/豚骨の香り|Chili Heat/唐辛子の辛み|Umami/旨み|Slurping Sound/すする音",
+  "long queues/行列|late-night cravings/深夜の空腹|ticket machine lines/券売機の列|rainy day queues/雨の日の行列|tourist crowds/観光客の波|empty stomachs/空腹の限界|the last train/終電前の駆け込み|winter winds/冬の寒風|midnight hunger/真夜中の食欲|lunch rush/昼のピーク",
+  "Kaedama Refusal/替玉を断らず|Small Talk/隣との世間話はなく|Eye Contact/店員と目を合わさず|Photo Menus/写真つきメニューはなく|Table Seats/テーブル席はなく|Sharing Dishes/シェアの取り皿はなく|Loud Voices/大声は響かず|Hesitation/券売機で迷わず|Waiting for Friends/連れを待たず|Diluted Soup/薄味への妥協はなく",
+  "Leftover Soup/スープを残さない|Peeking Sideways/隣の席を覗かない|Checking the Phone/スマホを見ない|Skipping the Egg/半熟たまごを外さない|Talking to Staff/店員に話しかけない|Diluting the Soup/水で薄めない|Thick Noodles/太麺を選ばない|Missing the Booth/味集中カウンターを外さない|Rushing the Meal/急いで食べ終えない|Forgetting the Order Sheet/オーダー用紙を書き忘れない",
+  "the flavor concentration booth/味集中カウンターで麺を啜る|the order sheet/オーダー用紙の丸つけに悩む|behind the bamboo blind/すだれの向こうに丼が現れるのを待つ|the steam of tonkotsu/豚骨の湯気に眼鏡が曇る|the kaedama call/替玉の札を置くタイミングを計る|the red sauce circle/赤い秘伝のたれの量で度胸を試す|the silent counter/無言のカウンターで箸を止めない|the ticket machine queue/券売機の前で後ろの視線に耐える|the last spoonful/レンゲの最後の一口を惜しむ|the midnight booth/深夜の個室で一人完食を誓う",
+  "a booth for one/隣の席との距離が、だいたい心の距離|the order sheet/オーダー用紙に全部丸をつけて、結局いつもの味|a second helping/替玉を頼んだ瞬間、隣のすだれも上がった|the red secret sauce/秘伝のたれ10倍を頼んで、後悔も10倍|a silent meal ticket/食券を買った時点で、もう会話は終わっていた|the perfect egg/半熟塩ゆでたまごの殻むきだけ異常に上達した|steam on glasses/湯気で眼鏡が曇り、視界まで味集中|a midnight queue/深夜1時の行列で、知らない人と空腹を分かち合う|the bamboo blind/すだれの向こうの店員さんとは、丼越しにしか会えない|an empty bowl/飲み干した丼の底の文字を、今日も拝む"
+],
 ];
