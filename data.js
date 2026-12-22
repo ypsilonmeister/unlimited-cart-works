@@ -407,7 +407,7 @@ const data=[
   "JIRO",
   "無限のマシマシ",
   "moyashi mountain|garlic mound|pork slabs|thick noodles|back fat snow|soy glaze|chili flakes|giant bowl|the call|lot timing",
-  "Extra Vegetables/ヤサイマシマシ|Garlic/ニンニク|Back Fat/アブラ|Karame Sauce/カラメ|Thick Noodles/極太麺|Bean Sprouts/もやし|Pork Chunks/豚|Cabbage/キャベツ|Chili Pepper/一味唐辛子|Emulsified Soup/乳化スープ",
+  "Extra Vegetables/ヤサイマシマシ|Garlic/ニンニク|Back Fat/アブラ|Karame Sauce/カラメ|Thick Noodles/極太麺|Bean Sprouts/もやし|Pork Chunks/豚|Cabbage/キャベツ|Chili Pepper/一味唐辛子|Emulsified Soup/乳化スープ|JIRO/二郎",
   "Pork Umami/豚の旨み|Garlic Breath/にんにくの息|Back Fat/背脂|Soup Surface/スープの油膜|Soy Glaze/カラメの醤油ダレ|Chili Heat/一味の辛み|Vegetable Steam/ヤサイの湯気|Grease Sheen/油の照り|Saltiness/塩気|Slurping Echo/すする音の反響",
   "morning queues/朝の行列|closure notices/臨時休業の貼り紙|lot waiting/ロットの待ち時間|weekend lines/週末の行列|hunger limits/空腹の限界|summer heat/真夏の炎天下|winter queues/冬の行列|the master's mood/店主の機嫌|sold-out signs/売り切れの札|the last bowl/本日最後の一杯",
   "Leaving Leftovers/食べきれないという言い訳はなく|Small Appetites/小食の居場所はなく|Chatting/私語は響かず|Phone Screens/スマホの画面は光らず|Second Thoughts/コールで迷わず|Weak Calls/小声のコールは通らず|Table Seats/テーブル席はなく|Sharing/シェアの概念はなく|Slow Eating/ゆっくり味わう余裕はなく|Skipping the Call/コールなしでは始まらず",
