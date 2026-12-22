@@ -441,6 +441,19 @@ const data=[
   "the mound of morisoba/特製もりそばの山に箸を沈める|the soup-wari counter/空いたつけ汁に割りスープを注ぐ|the portrait on the wall/笑顔の写真に見守られ麺をすする|the sweet-sour steam/甘辛酸の湯気で鼻腔を満たす|the chilled noodle gloss/水切りした艶やかな麺を束ねる|the naruto slice/ナルトの渦を眺めながらひと息つく|the big ceramic bowl/大盛りの重みを両手で受け止める|the line in Minami-Ikebukuro/南池袋の行列で胃袋を空ける|the classic broth sip/割り後の丼を抱えて最後の一滴を飲む|the disciples' sign/系譜の暖簾をくぐって原点を確かめる",
   "a light snack at lunch/「並」を頼んだはずなのに、他店の大盛りが着丼した|a dry soup bowl/麺を食べ終えて満腹なのに、スープ割りで第二章が始まる|a tiny bowl of ramen/「量も味のうち」という言葉を、胃袋が三十分かけて理解した|an empty appetite left/特製もりそば大盛りに挑み、帰りの階段で重力を感じた|a single origin map/「大勝軒」を調べていたら、暖簾分けの系譜図で一日が溶けた|a quiet soup finish/割りスープを足したら、気づけば中華そば一杯分になっていた|a stern founder face/壁の笑顔があまりに優しくて、残さず食べる使命感に燃える|a trendy thick dip/濃厚魚介に慣れた舌が、元祖の甘辛酸で昭和にタイムスリップ|a small portion habit/初めて並を食べた日、「小盛り」の意味を深く学んだ|a brief revival wait/旧店の場所を語っている間に、新店の列が二十人進んでいた"
 ],
+[
+  "天下一品",
+  "TENKAIPPIN",
+  "無限のこってり",
+  "kotteri soup|standing renge|chicken-bone broth|eleven vegetables|akanbo spice jar|karashi miso pot|garlic yakumi|free-bowl coupon|Kitashirakawa counter|yatai cart",
+  "Kotteri Soup/こってりスープ|Chicken Bones/鶏がら|Eleven Vegetables/十一種の野菜|Potage Broth/ポタージュのスープ|Akanbo Spice/赤ん坊|Karashi Miso/からし味噌|Garlic Yakumi/にんにく薬味|Kotteri MAX/こってりMAX|Number One/一号|Yatai Taste/屋台の味",
+  "Assari/あっさり|Kossari/こっさり|Number Three/三号|Number Two/二号|The 1971 Cart/昭和四十六年の屋台|Eleven First-Day Bowls/初日の十一杯|The Founder's Cart/木村勉の屋台|Ginkakuji Nights/銀閣寺の夜|Kitashirakawa/北白川|Soup to Eat/食べるスープ",
+  "October Firsts/十月一日|free-bowl coupons/一杯無料クーポン|mountains of chicken bones/鶏がらの山|months of trial/三年九か月の試行|kotteri cravings/こってり欲|condiment pots/卓上の薬味壺|Kotteri MAX trials/こってりMAXの試練|Kyoto ramen wars/京都屋台の激戦区|rice-in-soup finales/スープに沈めたライス|Akanbo levels/赤ん坊の辛さ段階",
+  "A Fallen Renge/レンゲは倒れず|A See-through Soup/スープの底は見えず|A Spotless Shirt/白いシャツは無傷で帰れず|Faded Lip Gloss/唇の照りは消えず|Assari Orders/あっさりを頼めず|Drinkable Soup/スープは飲み物にあらず|A Missed October First/十月一日は逃さず|Akanbo-Free Start/赤ん坊なしでは始まらず|Wavering Kotteri/こってり一筋は揺るがず|A Light Stomach/胃袋は軽く帰らず",
+  "Wearing White/白い服では来ない|Calling It Tonkotsu/こってりを豚骨と呼ばない|Saying Drink/こってりを「飲む」とは言わない|Doubting the Renge/立つレンゲを疑わない|Fearing Akanbo/赤ん坊を恐れない|Forgetting Karashi Miso/からし味噌を入れ忘れない|Sleeping Coupons/一杯無料クーポンを眠らせない|Passing the Sign/天一の看板を素通りしない|Plain White Rice/ライスを白いまま終わらせない|Assari on October First/十月一日にあっさりを選ばない",
+  "the renge test/レンゲを立てて濃度を確かめる|the heavy lift/麺を持ち上げてスープの重さを量る|the white shirt/ナプキンを襟に差して白シャツを守る|the condiment pots/からし味噌とにんにく薬味の配合を練る|the akanbo jar/赤ん坊を一辛ずつ足していく|the rice finale/残ったスープにライスを沈める|October first/十月一日のクーポンを数える|the Kitashirakawa counter/北白川の総本店で原点を拝む|the kossari dilemma/こってりとあっさりの間で揺れる|the home-ramen box/家麺のスープを鍋で再現する",
+  "a renge lying down/天一のレンゲ、置いたのではなく立てている|a spotless shirt/白シャツの一滴、洗濯機を三回回してもこってり|the word drink/飲み干したと言ったら「食べ干した」と直された|a free bowl for free/無料の一杯を受け取りに、有料の一杯を食べに行く|a quiet tonkotsu remark/「豚骨うまいね」の一言で、鶏がら講義が始まった|a gentle Akanbo/赤ん坊を三辛にして、泣いたのはこっちだった|an assari order/あっさりと言うつもりが、口が勝手に「こってり」|the 1971 cart/屋台の初日は十一杯、自分の今月の来店数とほぼ同じ|a home-cooked copy/家麺を作ったら、台所だけ北白川になった|a light dinner plan/夜は軽めにと決めて、こってりMAXの大盛"
+],
 ];
 
 // 大項目（2026-12-22 ゆうや決定で新設）。傘の名前は「聖〇戦争」で、
@@ -450,4 +463,4 @@ const categories=[
   {id:'men',label:'麺',title:'聖麺戦争',sub:'UNLIMITED NOODLE WORKS',pngHead:'聖 麺 戦 争    /    U N L I M I T E D   N O O D L E   W O R K S',receipt:'食券明細',footer:'合計　八節　替玉不可',mixId:'yaminabe-men',mixName:'闇鍋（麺の混合）'},
 ];
 // 店の大項目。ここに無い店は 'shop' 扱い。
-const packCat={'一蘭':'men','ラーメン二郎':'men','吉村家':'men','大勝軒':'men'};
+const packCat={'一蘭':'men','ラーメン二郎':'men','吉村家':'men','大勝軒':'men','天下一品':'men'};
