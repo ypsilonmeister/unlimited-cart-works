@@ -416,3 +416,12 @@ const data=[
   "a full mashimashi/全マシを頼んで、自分の限界もマシマシになった|the call/コールは完璧だったのに、箸が進まない|the vegetable tower/ヤサイの山に登頂し、麺に辿り着けない|a pork mountain/豚が二枚のはずが、数えたら四枚あった|the lot/隣のロットより先に食べ終えて、なぜか誇らしい|garlic forever/明日の会議のことは、ニンニクの後で考える|the closed sign/臨時休業の貼り紙の前で、三度見して帰る|an empty stomach/朝から何も食べずに来た自分を、途中で恨む|the giant bowl/食べ終えた丼を置く音が、今日一番大きい|tenchi-gaeshi/天地返しに失敗して、机上が小さな戦場"
 ],
 ];
+
+// 大項目（2026-12-22 ゆうや決定で新設）。傘の名前は「聖〇戦争」で、
+// 大項目ごとに真ん中の一字と英語字幕・テーマが切り替わる。
+const categories=[
+  {id:'shop',label:'店',title:'聖買戦争',sub:'UNLIMITED CART WORKS',pngHead:'聖 買 戦 争    /    U N L I M I T E D   C A R T   W O R K S',receipt:'詠唱明細',footer:'合計　八節　税込',mixId:'yaminabe',mixName:'闇鍋（全店混合）'},
+  {id:'men',label:'麺',title:'聖麺戦争',sub:'UNLIMITED NOODLE WORKS',pngHead:'聖 麺 戦 争    /    U N L I M I T E D   N O O D L E   W O R K S',receipt:'食券明細',footer:'合計　八節　替玉不可',mixId:'yaminabe-men',mixName:'闇鍋（麺の混合）'},
+];
+// 店の大項目。ここに無い店は 'shop' 扱い。
+const packCat={'一蘭':'men','ラーメン二郎':'men'};

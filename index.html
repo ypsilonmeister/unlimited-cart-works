@@ -1,33 +1,51 @@
 <!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>聖買戦争 ｜ Unlimited Cart Works</title>
+<title>聖〇戦争</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 30%,#303538,#141718 70%);color:#eee9dd;font:15px system-ui;min-height:100vh}main{max-width:1060px;margin:auto;padding:34px 24px;display:grid;grid-template-columns:300px 1fr;gap:48px}h1,h2,.line{font-family:Georgia,"Yu Mincho","Noto Serif CJK JP",serif}h1{font-size:42px;letter-spacing:.12em;margin:0}small,label,footer{font:12px monospace;letter-spacing:.09em;color:#d5b886}label{display:block;margin:28px 0 12px}button,input{font:inherit;color:inherit;background:transparent;border:1px solid #ffffff38;border-radius:5px;padding:11px;cursor:pointer}button:hover{background:#ffffff16}button:disabled{opacity:.42;cursor:default}#shops,.pair{display:grid;grid-template-columns:1fr 1fr;gap:7px}#shops button[aria-pressed=true]{background:#e6c99a;color:#191919;border-color:#e6c99a;font-weight:bold}.mixrow{display:flex;align-items:center;justify-content:space-between;margin-top:12px;font:12px monospace;letter-spacing:.09em;color:#d5b886}#mix{width:52px;height:28px;border-radius:999px;padding:0;position:relative;flex:none}#mix .knob{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#eee9dd;transition:left .15s}#mix[aria-checked=true]{background:#af3529;border-color:#af3529}#mix[aria-checked=true] .knob{left:27px}#roll{width:100%;margin:20px 0 9px;background:#af3529;font-size:18px;font-weight:bold;color:white;letter-spacing:.1em}#roll2{display:none}p{line-height:1.8;font-size:13px;color:#b8b9b7}article{color:#252320;background:#faf5e7;padding:26px 6% 32px;box-shadow:0 12px 36px #0006;position:relative}article:after{position:absolute;content:"";left:0;bottom:-9px;width:100%;height:10px;background:linear-gradient(135deg,#faf5e7 49%,transparent 50%) 0 0/18px 100%,linear-gradient(225deg,#faf5e7 49%,transparent 50%) 0 0/18px 100%}header,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{color:#685e50;font:12px monospace;letter-spacing:.1em}h2{font-size:clamp(21px,3vw,32px);margin:9px 0 16px;letter-spacing:.05em}#seal{font:bold 18px serif;transform:rotate(-9deg);border:3px double;padding:6px;color:#ad3223}header{border-bottom:2px solid;padding-bottom:12px}.row{border-top:1px dashed #b9af9b;padding:6px 0;gap:4px}.row button{border:0;color:#786d5a;padding:6px}.row button:hover,.row button[aria-pressed=true]{background:#eadcc6;color:#a32d20}.row .line{text-align:left;flex:1;color:#211f1c;overflow-wrap:anywhere;line-height:1.6;font-size:16px}.line i{display:block;color:#675b4c;font:italic 15px/1.4 Georgia,serif}.row:last-child .line,.row:last-child i{color:#a32d20;font-weight:bold}footer{border-top:2px solid;margin-top:6px;padding-top:18px}.barcode{height:28px;width:120px;background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 5px,#222 5px 6px,transparent 6px 8px,#222 8px 12px,transparent 12px 14px,#222 14px 15px,transparent 15px 19px)}dialog{width:min(480px,95%);background:#24292a;color:white;border:1px solid #aaa;padding:24px}dialog::backdrop{background:#0009}input{width:100%;cursor:text;margin-bottom:15px}#msg{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#171717;color:white;padding:12px;z-index:4}#msg:empty{display:none}svg{display:block;width:18px;height:18px}summary{cursor:pointer}details{margin-top:14px}
-@media(max-width:800px){#roll2{display:block;width:100%;margin:16px 0 4px;background:#af3529;font-size:17px;font-weight:bold;color:white;letter-spacing:.1em;border:0}main{display:block;padding:16px 12px 34px}article{margin-top:18px;padding:18px 12px}h1{font-size:29px}label{margin:15px 0 8px}#shops{grid-template-columns:repeat(4,1fr)}#shops button{padding:10px 0;font-size:12px}#roll{margin-top:12px}.pair button{padding:8px;font-size:14px}.row .line{font-size:14px}.line i{font-size:13px}.row{gap:0}.row button{padding:6px 4px}p{margin:8px 0}}
+*{box-sizing:border-box}body{--bg1:#303538;--bg2:#141718;--accent:#d5b886;--sel:#e6c99a;--btn:#af3529;--paper:#faf5e7;--seal:#ad3223;margin:0;background:radial-gradient(ellipse at 70% 30%,var(--bg1),var(--bg2) 70%);color:#eee9dd;font:15px system-ui;min-height:100vh}body[data-cat="men"]{--bg1:#54301f;--bg2:#1e110a;--accent:#eec27f;--sel:#f0b429;--btn:#c1272d;--paper:#fbf3df;--seal:#b03a2e}main{max-width:1060px;margin:auto;padding:34px 24px;display:grid;grid-template-columns:300px 1fr;gap:48px}h1,h2,.line{font-family:Georgia,"Yu Mincho","Noto Serif CJK JP",serif}h1{font-size:42px;letter-spacing:.12em;margin:0}small,label,footer{font:12px monospace;letter-spacing:.09em;color:var(--accent)}label{display:block;margin:28px 0 12px}button,input{font:inherit;color:inherit;background:transparent;border:1px solid #ffffff38;border-radius:5px;padding:11px;cursor:pointer}button:hover{background:#ffffff16}button:disabled{opacity:.42;cursor:default}#shops,.pair{display:grid;grid-template-columns:1fr 1fr;gap:7px}#shops button[aria-pressed=true],#cats button[aria-pressed=true]{background:var(--sel);color:#191919;border-color:var(--sel);font-weight:bold}.mixrow{display:flex;align-items:center;justify-content:space-between;margin-top:12px;font:12px monospace;letter-spacing:.09em;color:var(--accent)}#mix{width:52px;height:28px;border-radius:999px;padding:0;position:relative;flex:none}#mix .knob{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#eee9dd;transition:left .15s}#mix[aria-checked=true]{background:var(--btn);border-color:var(--btn)}#mix[aria-checked=true] .knob{left:27px}#roll{width:100%;margin:20px 0 9px;background:var(--btn);font-size:18px;font-weight:bold;color:white;letter-spacing:.1em}#roll2{display:none}p{line-height:1.8;font-size:13px;color:#b8b9b7}article{color:#252320;background:var(--paper);padding:26px 6% 32px;box-shadow:0 12px 36px #0006;position:relative}article:after{position:absolute;content:"";left:0;bottom:-9px;width:100%;height:10px;background:linear-gradient(135deg,var(--paper) 49%,transparent 50%) 0 0/18px 100%,linear-gradient(225deg,var(--paper) 49%,transparent 50%) 0 0/18px 100%}header,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{color:#685e50;font:12px monospace;letter-spacing:.1em}h2{font-size:clamp(21px,3vw,32px);margin:9px 0 16px;letter-spacing:.05em}#seal{font:bold 18px serif;transform:rotate(-9deg);border:3px double;padding:6px;color:var(--seal)}header{border-bottom:2px solid;padding-bottom:12px}.row{border-top:1px dashed #b9af9b;padding:6px 0;gap:4px}.row button{border:0;color:#786d5a;padding:6px}.row button:hover,.row button[aria-pressed=true]{background:#eadcc6;color:#a32d20}.row .line{text-align:left;flex:1;color:#211f1c;overflow-wrap:anywhere;line-height:1.6;font-size:16px}.line i{display:block;color:#675b4c;font:italic 15px/1.4 Georgia,serif}.row:last-child .line,.row:last-child i{color:#a32d20;font-weight:bold}footer{border-top:2px solid;margin-top:6px;padding-top:18px}.barcode{height:28px;width:120px;background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 5px,#222 5px 6px,transparent 6px 8px,#222 8px 12px,transparent 12px 14px,#222 14px 15px,transparent 15px 19px)}dialog{width:min(480px,95%);background:#24292a;color:white;border:1px solid #aaa;padding:24px}dialog::backdrop{background:#0009}input{width:100%;cursor:text;margin-bottom:15px}#msg{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#171717;color:white;padding:12px;z-index:4}#msg:empty{display:none}svg{display:block;width:18px;height:18px}summary{cursor:pointer}details{margin-top:14px}
+@media(max-width:800px){#roll2{display:block;width:100%;margin:16px 0 4px;background:var(--btn);font-size:17px;font-weight:bold;color:white;letter-spacing:.1em;border:0}main{display:block;padding:16px 12px 34px}article{margin-top:18px;padding:18px 12px}h1{font-size:29px}label{margin:15px 0 8px}#shops{grid-template-columns:repeat(4,1fr)}#shops button{padding:10px 0;font-size:12px}#roll{margin-top:12px}.pair button{padding:8px;font-size:14px}.row .line{font-size:14px}.line i{font-size:13px}.row{gap:0}.row button{padding:6px 4px}p{margin:8px 0}}
 </style>
-<main><aside><small>UNLIMITED CART WORKS</small><h1>聖買戦争</h1>
-<label>01　召喚する店を選ぶ</label><div id="shops"></div>
-<div class="mixrow"><span>闇鍋（全店混合）</span><button id="mix" role="switch" aria-checked="false" aria-label="闇鍋（全店混合）"><span class="knob"></span></button></div>
+<main><aside><small id="sub">UNLIMITED CART WORKS</small><h1 id="brand">聖買戦争</h1>
+<label>01　大項目を選ぶ</label><div id="cats" class="pair"></div>
+<label>02　召喚する店を選ぶ</label><div id="shops"></div>
+<div class="mixrow"><span id="mixlabel">闇鍋（店の混合）</span><button id="mix" role="switch" aria-checked="false" aria-label="闇鍋（大項目内の混合）"><span class="knob"></span></button></div>
 <button id="roll">✧　詠唱を生成</button><div class="pair"><button id="undo">ひとつ戻す</button><button id="reset">初期詠唱に戻す</button></div>
 <p>本文を押して英日を編集。右の鍵で行を固定し、↻ でその行だけ再抽選できます。</p>
-<label>02　詠唱を持ち帰る</label><div class="pair"><button id="copy">全文コピー</button><button id="png">PNG 保存</button></div><button id="share" style="width:100%;margin-top:8px">共有URLをコピー</button>
+<label>03　詠唱を持ち帰る</label><div class="pair"><button id="copy">全文コピー</button><button id="png">PNG 保存</button></div><button id="share" style="width:100%;margin-top:8px">共有URLをコピー</button>
 <p>非公式パロディ作品 ｜ 全八節（店の切替で固定解除）<br>編集内容はページを閉じると消えます。共有URLは候補の並びだけを表し、固定・編集は含まれません。</p></aside>
-<article><header><span>聖買戦争　/　詠唱明細</span><span id="seal"></span></header><h2 id="title"></h2><div id="lines"></div><button id="roll2">✧　詠唱を生成</button><footer><div class="barcode"></div>合計　八節　税込</footer></article></main>
+<article><header><span id="receipt-head">聖買戦争　/　詠唱明細</span><span id="seal"></span></header><h2 id="title"></h2><div id="lines"></div><button id="roll2">✧　詠唱を生成</button><footer><div class="barcode"></div><span id="receipt-foot">合計　八節　税込</span></footer></article></main>
 <dialog><form><strong>詠唱を編集</strong><label for="en">English</label><input id="en" required maxlength="110"><label for="ja">日本語</label><input id="ja" required maxlength="60"><div class="pair"><button type="button" id="cancel">取消</button><button>反映して固定</button></div></form></dialog><div id="msg" role="status"></div>
 <script src="data.js"></script>
-<script src="chant-engine/engine.js?v=4"></script>
-<script src="chant-engine/adapters/cart.js?v=4"></script>
+<script src="chant-engine/engine.js?v=5"></script>
+<script src="chant-engine/adapters/cart.js?v=5"></script>
 <script>
 // 状態管理・抽選は chant-engine（submodule）に委譲し、このファイルは画面とPNGだけを持つ
 const $=s=>document.querySelector(s)
-const engine=ChantEngine.createChantEngine(CartAdapter.cartConfig(data,{}))
+const MIXIDS=categories.map(c=>c.mixId)
+const catIdOf=k=>packCat[data[k][0]]||'shop'
+const engine=ChantEngine.createChantEngine(CartAdapter.cartConfig(data,{
+mixedPackIds:['yaminabe-men'],
+mixedPoolFor(baseId){const cat=catIdOf(Number(baseId||'0'));const ids=[];data.forEach((row,k)=>{if(catIdOf(k)===cat)ids.push(String(k))});return ids}
+}))
 let idx,timer
 function poem(){return engine.getLines()}
 function button(parent,txt,fn){let el=document.createElement('button');el.textContent=txt;el.onclick=fn;parent.append(el);return el}
+function catOf(st){
+if(st.packId==='yaminabe-men')return categories[1]
+const k=Number(MIXIDS.includes(st.packId)?(st.basePackId||'0'):st.packId)
+return categories.find(c=>c.id===catIdOf(k))
+}
 function render(){
-const st=engine.getState(),mixed=st.packId==='yaminabe',[name,en,title]=data[Number(mixed?(st.basePackId||'0'):st.packId)]
-$('#seal').textContent=name;$('#title').textContent=mixed?'闇鍋（全店混合）':title;$('#undo').disabled=!engine.historyLength()
+const st=engine.getState(),cat=catOf(st),mixed=st.packId===cat.mixId,[name,en,title]=data[Number(mixed?(st.basePackId||'0'):st.packId)]
+document.body.dataset.cat=cat.id
+$('#brand').textContent=cat.title;$('#sub').textContent=cat.sub
+document.title=cat.title+' ｜ '+cat.sub.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())
+$('#receipt-head').textContent=cat.title+'　/　'+cat.receipt;$('#receipt-foot').textContent=cat.footer
+$('#seal').textContent=name;$('#title').textContent=mixed?cat.mixName:title;$('#undo').disabled=!engine.historyLength()
+$('#cats').replaceChildren()
+categories.forEach(c=>button($('#cats'),c.label,()=>{if(c.id===cat.id)return;const k=data.findIndex((row,i)=>catIdOf(i)===c.id);engine.setPack(String(k));render()}).setAttribute('aria-pressed',c.id===cat.id))
 $('#shops').replaceChildren()
-data.forEach(([n],k)=>button($('#shops'),n,()=>{if(String(k)===st.packId)return;engine.setPack(String(k));render()}).setAttribute('aria-pressed',String(k)===st.packId))
+data.forEach(([n],k)=>{if(catIdOf(k)!==cat.id)return;button($('#shops'),n,()=>{if(String(k)===st.packId)return;engine.setPack(String(k));render()}).setAttribute('aria-pressed',String(k)===st.packId)})
+$('#mixlabel').textContent='闇鍋（'+cat.label+'の混合）'
 $('#mix').setAttribute('aria-checked',mixed)
 $('#lines').replaceChildren()
 poem().forEach(([e,j],i)=>{
@@ -41,10 +59,10 @@ let redo=button(row,'↻',()=>{engine.rollUnit(i);render()});redo.disabled=!!st.
 })
 $('#roll').disabled=st.locks.every(Boolean);$('#roll2').disabled=st.locks.every(Boolean)
 }
-function roll(){if(engine.getState().packId==='yaminabe')engine.rollAll({full:true});else engine.rollAll();render()}
+function roll(){if(MIXIDS.includes(engine.getState().packId))engine.rollAll({full:true});else engine.rollAll();render()}
 $('#roll').onclick=roll
 $('#roll2').onclick=roll
-$('#mix').onclick=()=>{const st=engine.getState();if(st.packId==='yaminabe'){engine.setPack(st.basePackId||'0')}else{engine.setPack('yaminabe');engine.rollAll({full:true})}render()}
+$('#mix').onclick=()=>{const st=engine.getState(),cat=catOf(st);if(st.packId===cat.mixId){engine.setPack(st.basePackId||'0')}else{engine.setPack(cat.mixId);engine.rollAll({full:true})}render()}
 $('#undo').onclick=()=>{engine.undo();render()}
 $('#reset').onclick=()=>{engine.reset();render()}
 $('#cancel').onclick=()=>$('dialog').close()
@@ -55,12 +73,12 @@ try{await navigator.clipboard.writeText(str)}catch{let t=document.createElement(
 $('#share').onclick=async()=>{let url=location.origin+location.pathname+'#s='+engine.encodeShare()
 try{await navigator.clipboard.writeText(url)}catch{let t=document.createElement('textarea');document.body.append(t);t.value=url;t.select();let ok=document.execCommand('copy');if(!ok)return msg('共有URLのコピーに失敗しました');t.remove()}msg('共有URLをコピーしました')}
 $('#png').onclick=()=>{
-let st=engine.getState(),base=data[Number(st.packId==='yaminabe'?(st.basePackId||'0'):st.packId)]
+let st=engine.getState(),cat=catOf(st),mixed=st.packId===cat.mixId,base=data[Number(mixed?(st.basePackId||'0'):st.packId)]
 let c=document.createElement('canvas');c.width=1200;c.height=1560;let x=c.getContext('2d')
 x.fillStyle='#fbf5e6';x.fillRect(0,0,1200,1560)
 function write(t,y,font,color){x.fillStyle=color;x.font=font;x.fillText(t,72,y,1056)}
-write('聖 買 戦 争    /    U N L I M I T E D   C A R T   W O R K S',86,'26px sans-serif','#776549')
-write((st.packId==='yaminabe'?'闇鍋（全店混合）':base[2])+'　｜　'+base[0],175,'bold 56px serif','#982f21')
+write(cat.pngHead,86,'26px sans-serif','#776549')
+write((mixed?cat.mixName:base[2])+'　｜　'+base[0],175,'bold 56px serif','#982f21')
 poem().forEach(([a,b],i)=>{let y=226+i*158;x.fillStyle='#c4baa9';x.fillRect(72,y,1056,2)
 write(a,y+58,'italic 34px Georgia,serif','#675b4c');write('――'+b,y+117,'bold 38px serif',i===7?'#982f21':'#231f1b')})
 let a=document.createElement('a');a.download=base[1]+'-Works.png';a.href=c.toDataURL();a.click()}
