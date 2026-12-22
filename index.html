@@ -15,8 +15,8 @@
 <article><header><span id="receipt-head">聖買戦争　/　詠唱明細</span><span id="seal"></span></header><h2 id="title"></h2><div id="lines"></div><button id="roll2">✧　詠唱を生成</button><footer><div class="barcode"></div><span id="receipt-foot">合計　八節　税込</span></footer></article></main>
 <dialog><form><strong>詠唱を編集</strong><label for="en">English</label><input id="en" required maxlength="110"><label for="ja">日本語</label><input id="ja" required maxlength="60"><div class="pair"><button type="button" id="cancel">取消</button><button>反映して固定</button></div></form></dialog><div id="msg" role="status"></div>
 <script src="data.js"></script>
-<script src="chant-engine/engine.js?v=5"></script>
-<script src="chant-engine/adapters/cart.js?v=5"></script>
+<script src="chant-engine/engine.js?v=6"></script>
+<script src="chant-engine/adapters/cart.js?v=6"></script>
 <script>
 // 状態管理・抽選は chant-engine（submodule）に委譲し、このファイルは画面とPNGだけを持つ
 const $=s=>document.querySelector(s)
@@ -24,6 +24,7 @@ const MIXIDS=categories.map(c=>c.mixId)
 const catIdOf=k=>packCat[data[k][0]]||'shop'
 const engine=ChantEngine.createChantEngine(CartAdapter.cartConfig(data,{
 mixedPackIds:['yaminabe-men'],
+bowlPackIds:data.map((row,k)=>k).filter(k=>catIdOf(k)==='men').map(String),
 mixedPoolFor(baseId){const cat=catIdOf(Number(baseId||'0'));const ids=[];data.forEach((row,k)=>{if(catIdOf(k)===cat)ids.push(String(k))});return ids}
 }))
 let idx,timer
