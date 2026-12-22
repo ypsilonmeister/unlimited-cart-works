@@ -402,4 +402,17 @@ const data=[
   "the flavor concentration booth/味集中カウンターで麺を啜る|the order sheet/オーダー用紙の丸つけに悩む|behind the bamboo blind/すだれの向こうに丼が現れるのを待つ|the steam of tonkotsu/豚骨の湯気に眼鏡が曇る|the kaedama call/替玉の札を置くタイミングを計る|the red sauce circle/赤い秘伝のたれの量で度胸を試す|the silent counter/無言のカウンターで箸を止めない|the ticket machine queue/券売機の前で後ろの視線に耐える|the last spoonful/レンゲの最後の一口を惜しむ|the midnight booth/深夜の個室で一人完食を誓う",
   "a booth for one/隣の席との距離が、だいたい心の距離|the order sheet/オーダー用紙に全部丸をつけて、結局いつもの味|a second helping/替玉を頼んだ瞬間、隣のすだれも上がった|the red secret sauce/秘伝のたれ10倍を頼んで、後悔も10倍|a silent meal ticket/食券を買った時点で、もう会話は終わっていた|the perfect egg/半熟塩ゆでたまごの殻むきだけ異常に上達した|steam on glasses/湯気で眼鏡が曇り、視界まで味集中|a midnight queue/深夜1時の行列で、知らない人と空腹を分かち合う|the bamboo blind/すだれの向こうの店員さんとは、丼越しにしか会えない|an empty bowl/飲み干した丼の底の文字を、今日も拝む"
 ],
+[
+  "ラーメン二郎",
+  "JIRO",
+  "無限のマシマシ",
+  "moyashi mountain|garlic mound|pork slabs|thick noodles|back fat snow|soy glaze|chili flakes|giant bowl|the call|lot timing",
+  "Extra Vegetables/ヤサイマシマシ|Garlic/ニンニク|Back Fat/アブラ|Karame Sauce/カラメ|Thick Noodles/極太麺|Bean Sprouts/もやし|Pork Chunks/豚|Cabbage/キャベツ|Chili Pepper/一味唐辛子|Emulsified Soup/乳化スープ",
+  "Pork Umami/豚の旨み|Garlic Breath/にんにくの息|Back Fat/背脂|Soup Surface/スープの油膜|Soy Glaze/カラメの醤油ダレ|Chili Heat/一味の辛み|Vegetable Steam/ヤサイの湯気|Grease Sheen/油の照り|Saltiness/塩気|Slurping Echo/すする音の反響",
+  "morning queues/朝の行列|closure notices/臨時休業の貼り紙|lot waiting/ロットの待ち時間|weekend lines/週末の行列|hunger limits/空腹の限界|summer heat/真夏の炎天下|winter queues/冬の行列|the master's mood/店主の機嫌|sold-out signs/売り切れの札|the last bowl/本日最後の一杯",
+  "Leaving Leftovers/食べきれないという言い訳はなく|Small Appetites/小食の居場所はなく|Chatting/私語は響かず|Phone Screens/スマホの画面は光らず|Second Thoughts/コールで迷わず|Weak Calls/小声のコールは通らず|Table Seats/テーブル席はなく|Sharing/シェアの概念はなく|Slow Eating/ゆっくり味わう余裕はなく|Skipping the Call/コールなしでは始まらず",
+  "Ordering Light/少なめを頼まない|Leaving Vegetables/ヤサイを残さない|Whispering the Call/コールを囁かない|Sitting Apart/カウンター以外に座らない|Checking the Phone/スマホを触らない|Garlic Compromise/ニンニク少なめで妥協しない|Breaking the Lot/ロットを乱さない|Talking Loudly/大声で話さない|Resting Chopsticks/箸を休めない|Forgetting Tenchi-Gaeshi/天地返しを忘れない",
+  "the call/コールの順番で喉が震える|the vegetable mountain/ヤサイの山を崩さずに掘る|the garlic question/「ニンニク入れますか」に即答する|tenchi-gaeshi/天地返しで麺とヤサイを入れ替える|the pork slab/豚の塊に箸を入れて震える|the lot's pace/ロットの速度に食らいつく|the steam/湯気の向こうで店主と目が合う|the last moyashi/最後のもやし一本まで拾う|the counter silence/無言のカウンターで汗を拭う|the giant bowl/丼の底を見て小さく頷く",
+  "a full mashimashi/全マシを頼んで、自分の限界もマシマシになった|the call/コールは完璧だったのに、箸が進まない|the vegetable tower/ヤサイの山に登頂し、麺に辿り着けない|a pork mountain/豚が二枚のはずが、数えたら四枚あった|the lot/隣のロットより先に食べ終えて、なぜか誇らしい|garlic forever/明日の会議のことは、ニンニクの後で考える|the closed sign/臨時休業の貼り紙の前で、三度見して帰る|an empty stomach/朝から何も食べずに来た自分を、途中で恨む|the giant bowl/食べ終えた丼を置く音が、今日一番大きい|tenchi-gaeshi/天地返しに失敗して、机上が小さな戦場"
+],
 ];
