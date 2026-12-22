@@ -454,6 +454,32 @@ const data=[
   "the renge test/レンゲを立てて濃度を確かめる|the heavy lift/麺を持ち上げてスープの重さを量る|the white shirt/ナプキンを襟に差して白シャツを守る|the condiment pots/からし味噌とにんにく薬味の配合を練る|the akanbo jar/赤ん坊を一辛ずつ足していく|the rice finale/残ったスープにライスを沈める|October first/十月一日のクーポンを数える|the Kitashirakawa counter/北白川の総本店で原点を拝む|the kossari dilemma/こってりとあっさりの間で揺れる|the home-ramen box/家麺のスープを鍋で再現する",
   "a renge lying down/天一のレンゲ、置いたのではなく立てている|a spotless shirt/白シャツの一滴、洗濯機を三回回してもこってり|the word drink/飲み干したと言ったら「食べ干した」と直された|a free bowl for free/無料の一杯を受け取りに、有料の一杯を食べに行く|a quiet tonkotsu remark/「豚骨うまいね」の一言で、鶏がら講義が始まった|a gentle Akanbo/赤ん坊を三辛にして、泣いたのはこっちだった|an assari order/あっさりと言うつもりが、口が勝手に「こってり」|the 1971 cart/屋台の初日は十一杯、自分の今月の来店数とほぼ同じ|a home-cooked copy/家麺を作ったら、台所だけ北白川になった|a light dinner plan/夜は軽めにと決めて、こってりMAXの大盛"
 ],
+[
+  "蒙古タンメン中本",
+  "NAKAMOTO",
+  "無限の北極",
+  "Hokkyoku broth|mapo ladle|Makoto towel|Moko rice bowl|chilled miso dip|heat-level chart|half-Hokkyoku ticket|miso egg noodle bowl|Nakamoto point stamp|red Makoto shirt",
+  "Chili miso/北極の唐辛子色のスープ|Mapo gravy/蒙古タンメンの辛子麻婆|Twin miso broth/冷し五目味噌の合わせスープ|Stewed cabbage juice/味噌タンメンの煮込み野菜の甘み|Hiyashi Miso pork/五目蒙古に加えた冷し味噌の肉|Salt broth/辛さゼロの塩タンメン|Mapo on rice/定食の白飯に流した麻婆|Stir-fried vegetable juice/冷し味噌やさいの炒め野菜の汁|Chili-speckled miso/唐辛子を抱いた秘伝味噌|Egg yolk in red soup/味噌卵麺の赤に溶いた黄身",
+  "the Makoto crest/胸に据えた誠の一字|the white of the tofu/蒙古麻婆に残る豆腐の白|the cool noodle plate/冷し味噌のつけ汁を待つ冷たい麺|the last beansprout/北極に浮かぶ最後のもやし|the Moko tricolor/蒙古丼を三色に分ける国境|the little rice bowl/定食の小碗に築いた白飯の堤|the app stamp/中本アプリに落ちる電子スタンプ|the gentleness of level zero/塩タンメンの辛さゼロのやさしさ|a Makoto fan/北極の湯気を払う中本の扇子|the yolk at level eight/辛さ八の味噌卵麺に灯る黄身",
+  "level-three rehearsals/味噌タンメン辛さ三での予行演習|first meetings with level five/辛さ五の麻婆との初顔合わせ|Gomoku upgrades/五目蒙古へ上がる二段の階段|Hokkyoku thaws/北極で額から始まる雪どけ|Hiyashi Miso mirages/冷し味噌の名が見せる涼しい幻|half-bowl expeditions/半北極での小さな極地遠征|mapo high tides/白飯の岸に迫る定食の麻婆潮|egg rescues/味噌卵麺の黄身の救出劇|Moko border crossings/蒙古丼の肉と麻婆の境目|Makoto towel changes/北極完食までの中本タオルの交代",
+  "a frozen Hokkyoku/北極の名に氷を期待せず|a cold miso dip/冷し味噌のつけ汁まで冷たいと思わず|a mapo-free Moko/蒙古タンメンの麻婆を飾りと見なさず|a hidden Makoto crest/胸の「誠」を北極の染みで隠さず|a level-five Hokkyoku/北極の九を蒙古の五と読み違えず|a single broth in chilled Gomoku/冷し五目味噌を一つのスープと侮らず|half the fire/半北極の辛さまで半分と数えず|an empty middle ground/蒙古丼の三色を初手で混ぜず|a forgotten zero/辛さ表のゼロを場外と呼ばず|a dry towel pledge/北極を前にタオルの出番を疑わず",
+  "an unbroken mapo levee/定食の白飯の堤は最後までもたない|a tame miso egg bowl/味噌卵麺は卵の名ほど甘くない|a number above the menu/北極の向こうの冷し味噌を忘れない|a one-color Moko bowl/蒙古丼をただの麻婆丼とは呼ばない|an Arctic weather forecast/北極の食券で防寒具は選ばない|a silent Makoto seal/誠の印を見て素通りはできない|a square of untouched tofu/蒙古麻婆の豆腐を角のまますくえない|a missing point stamp/食券のあとに中本アプリをしまわない|a smaller heat rating/半冷し味噌の十を五には割らない|a mild vegetable disguise/北極やさいの「やさい」だけは信じない",
+  "the edge of the mapo/蒙古タンメンの麻婆の境をれんげでなぞる|the arithmetic of Moko/券売機で味噌の三から蒙古の五を数える|the last red drops/北極を前に誠のタオルを二つに畳む|the brief thaw/冷し味噌に冷たい麺の先だけを浸す|the white rice border/定食の白飯に辛子麻婆の運河を掘る|the two shades of miso/五目蒙古に冷し味噌の肉を探す|the steaming red horizon/北極やさいの煮込み野菜を一枚めくる|the floating half-moons/味噌卵麺の黄身を白身ごと岸に寄せる|the triple border/蒙古丼の三色の交点にれんげを立てる|the wait for the stamp/中本アプリを開いて電子の判を待つ",
+  "an ice cube at the North Pole/北極に着いたのにタオルは熱帯仕様だ|half a chili mark/半北極を二で割ったのは丼のほうだった|a cold bowl of dip/冷し味噌で涼めたのはつける前の麺だけだ|a blank map of Moko/蒙古丼の三国境はれんげ一杯で消滅した|a mild vegetable ticket/北極やさいで優しかったのは「やさい」の字だけだ|a dry souvenir towel/中本のタオルをもらい、中本で使い初めた|a geography textbook/北極の先が「冷し」だなんて地図にもない|a second side dish/定食を足したら麻婆に麻婆の付き人が来た|an innocent egg/味噌卵麺の卵を避難させた先も辛さ八だ|a quiet victory speech/北極完食の話をしたら先に額が思い出した"
+],
+[
+  "すするTV",
+  "SUSURU TV",
+  "無限の完飲",
+  "daily slurp counter|six-thirty ramen reel|bowl portrait album|noodle-lift close-up|steam-fogged viewfinder|one-man ramen shoot|slurp-shaped waveform|shopfront opening shot|post-slurp voice track|bowl-by-bowl atlas",
+  "The opening slurp/開幕のずるずる|The six-thirty bell/十八時半の配信ベル|The steam in the thumbnail/サムネの湯気|Ink from the episode counter/第何回の数字のインク|The beat of a noodle lift/麺上げ一拍のリズム|The hiss before the voice-over/後録り前のすすり音|The glow of the record light/ひとり撮影の赤いランプ|A close-up of broth/スープどアップの照り|The hum of the ramen fest/SUSURUラーメンフェスのざわめき|The bounce of the ramen song/ラーメン・ソングの弾み",
+  "a seat opposite the lens/カメラの向かいの一人席|a page in the ramen atlas/ラーメン図鑑の次の一頁|a note on the bowl's face/惚れた丼顔のメモ|a comment naming the next shop/次の名店を推すコメント|a mouthful waiting for words/後録りの言葉を待つ一口|an unrated bowl/点数をつけない一杯|a question for the cook/店主に聞きたいことひとつ|a place for tomorrow's slurp/明日のずるずるの席|a greeting after the last sip/飲み終えてのごっそーれ|a festival made of bowls/名店を集めた麺のフェス",
+  "days numbered in bowls/丼で数えた日々|opening takes beneath shop signs/看板を背にした口上|noodle lifts facing the lens/レンズに向けた麺上げ|steamy thumbnail shoots/湯気が相手のサムネ撮影|sprints through voice-over scripts/早口で駆ける食レポ原稿|shopfronts found by their bowl portraits/丼顔を頼りに訪ねた暖簾|prefectural borders crossed for noodles/一杯を求めてまたいだ県境|questions across the stockpot/寸胴越しの店主インタビュー|six-thirty premieres/十八時半の新作公開|sign-offs over empty bowls/空の丼に添えたごっそーれ",
+  "a skipped bowl number/毎日一杯の通し番号を飛ばさず|a greeting without a slurp/名乗る前のずるずるを惜しまず|a scorecard for broth/スープに採点表を突きつけず|a close-up of a thumb/親指を丼顔の主役に据えず|a frosty festival stage/麺フェスの客席を湯気だけで沸かさず|a cold bowl on standby/撮れ高待ちで麺を冷まさず|a sprint through the meal/後録りの速さで実食を急かさず|a city with no bowl attached/遠征先を地名だけでは覚えず|a closing line at the first sip/一口目で締めの挨拶を出さず|a nameless bowl in the atlas/図鑑の店名を丼の色で代用せず",
+  "a lost strand in the shot/箸の陰に主役の麺を隠さない|a borrowed close-up/昨日の丼を今日の寄りに使い回さない|a trailer that eats the ending/サムネに完飲の見せ場を譲らない|a timetable without supper/十八時半をただの時刻にしない|a thumbnail as a whole meal/丼顔だけで食べた気にならない|a skipped shop credit/概要欄の「本日のお店」を忘れない|an atlas with no taste notes/ラーメン図鑑を住所録で終わらせない|a second take of the first bite/最初の一口にテイク二は頼まない|an empty bowl for every ending/完食と完飲を一緒くたにしない|a lonely final slurp/最後のすすり音を編集で切らない",
+  "steam on the viewfinder/曇った画面から麺のピントを救う|a counter set for two/一人席の正面にカメラを座らせる|the pause before a lift/箸をひねって麺をレンズに向ける|the first sip in silence/無言のひと口に後から声を当てる|a playback full of noodles/再生画面の麺に早口で追いつく|a microphone after lunch/食後のマイクにスープの余韻を渡す|a map of slurps/丼顔のメモから次の暖簾を選ぶ|the gap between episodes/昨日の丼から今日の回数をひとつ足す|the closing shot/空いた器をカメラに傾ける|the thumbnail's narrow frame/サムネの枠に長い麺を収める",
+  "a second take of lunch/丼の寄りを撮り直したい。もう中身がない|a late alarm/十八時半、時計を見るより先に腹が鳴る|a quiet replay/店内は無言、再生した途端に早口になる|an ordinary calendar/暦の単位を日から杯に替えた。普通に使える|an anonymous bowl/丼顔で店を当てたら地図の出番がなくなった|a wordless noodle lift/麺を一本持ち上げただけで解説が一段落分|a fourth wall/一人で食べたのにコメント欄では相席だ|a matching food ticket/一人席の向かいは満席。カメラ一名様だ|a quiet sign-off/ごっそーれ、と閉じたら自動再生が替玉した|a reservation for tomorrow/完飲して席を立った。次回予告ではもう着席だ"
+],
 ];
 
 // 大項目（2026-12-22 ゆうや決定で新設）。傘の名前は「聖〇戦争」で、
@@ -463,4 +489,4 @@ const categories=[
   {id:'men',label:'麺',title:'聖麺戦争',sub:'UNLIMITED NOODLE WORKS',pngHead:'聖 麺 戦 争    /    U N L I M I T E D   N O O D L E   W O R K S',receipt:'食券明細',footer:'合計　八節　替玉不可',mixId:'yaminabe-men',mixName:'闇鍋（麺の混合）'},
 ];
 // 店の大項目。ここに無い店は 'shop' 扱い。
-const packCat={'一蘭':'men','ラーメン二郎':'men','吉村家':'men','大勝軒':'men','天下一品':'men'};
+const packCat={'一蘭':'men','ラーメン二郎':'men','吉村家':'men','大勝軒':'men','天下一品':'men','蒙古タンメン中本':'men','すするTV':'men'};
