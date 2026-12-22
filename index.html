@@ -25,7 +25,7 @@ const catIdOf=k=>packCat[data[k][0]]||'shop'
 const engine=ChantEngine.createChantEngine(CartAdapter.cartConfig(data,{
 mixedPackIds:['yaminabe-men'],
 bowlPackIds:data.map((row,k)=>k).filter(k=>catIdOf(k)==='men').map(String),
-shortNames:{'ラーメン二郎':'二郎'},
+shortNames:{'ラーメン二郎':'二郎','天下一品':'天一','蒙古タンメン中本':'中本'},
 mixedPoolFor(baseId){const cat=catIdOf(Number(baseId||'0'));const ids=[];data.forEach((row,k)=>{if(catIdOf(k)===cat)ids.push(String(k))});return ids}
 }))
 let idx,timer
