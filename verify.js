@@ -78,16 +78,16 @@ data.forEach((shop, k) => {
 });
 
 // --- index.html の機能フック ---
-const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
+const html = ['index.html', 'app.js', 'receipt.js'].map(file => fs.readFileSync(path.join(__dirname, file), 'utf8')).join('\n');
 check('index.html が data.js を読み込む', html.includes('<script src="data.js"></script>'));
 for (const id of ['shops', 'roll', 'undo', 'reset', 'copy', 'png', 'share', 'roll2', 'lines', 'title', 'seal']) {
   check(`要素 #${id} がある`, html.includes(`id="${id}"`));
 }
-check('編集ダイアログがある', html.includes('<dialog>') && html.includes('id="en"') && html.includes('id="ja"'));
+check('編集ダイアログがある', html.includes('<dialog ') && html.includes('id="en"') && html.includes('id="ja"'));
 check('固定（鍵）ボタンが生成される', html.includes('を固定'));
 check('行ごとの再抽選（↻）がある', html.includes('↻') && html.includes('を再抽選'));
 check('chant-engine（submodule）を使う', html.includes('chant-engine/engine.js') && html.includes('chant-engine/adapters/cart.js') && html.includes('createChantEngine'));
-check('共有URLがある', html.includes('encodeShare') && html.includes('decodeShare'));
+check('共有URLがある', html.includes('encodeSnapshot') && html.includes('decodeShare'));
 check('コピーが Clipboard API を使う', html.includes('navigator.clipboard.writeText'));
 check('PNG 保存が canvas で生成される', html.includes('toDataURL'));
 
