@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>聖〇戦争</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=rail-1">
 </head>
 <body>
 <main>
@@ -22,12 +22,13 @@
         <span><strong>闇鍋</strong><span id="mixlabel"></span></span><span class="switch" aria-hidden="true"></span>
       </button>
       <div class="issue"><button id="roll">✧　詠唱を生成</button><button id="undo" disabled>ひとつ戻す</button></div>
-      <details><summary>編集と固定の使い方</summary><p>本文を押すと英日を編集できます。鍵で節を固定し、↻ でその節だけ再抽選。店を替えると固定は解除されます。</p><button id="reset">初期詠唱に戻す</button></details>
+      <details><summary>編集と固定の使い方</summary><p>本文を押すと英日を編集できます。鍵で節を固定し、↻ でその節だけ再抽選。召喚先を替えると固定は解除されます。</p><button id="reset">初期詠唱に戻す</button></details>
     </section>
   </aside>
   <div class="output">
     <article aria-labelledby="title">
       <header><div><span class="kicker" id="ticket-en">CHANT RECEIPT</span><div id="receipt-head">聖買戦争　/　詠唱明細</div></div><span id="seal"></span></header>
+      <p id="fiction-label" hidden></p>
       <h2 id="title"></h2>
       <div id="lines"></div>
       <footer><div class="barcode" aria-hidden="true"></div><span id="receipt-foot">合計　八節　税込</span></footer>
@@ -47,9 +48,9 @@
 <dialog id="manual" aria-labelledby="manual-title"><h3 id="manual-title">手動でコピー</h3><label for="manual-text">下の内容を選択してコピーしてください。</label><textarea readonly id="manual-text"></textarea><button type="button" id="manual-close">閉じる</button></dialog>
 <div id="msg" role="status"></div>
 <script src="data.js"></script>
-<script src="chant-engine/engine.js?v=snapshot-1"></script>
-<script src="chant-engine/adapters/cart.js?v=snapshot-1"></script>
-<script src="receipt.js"></script>
-<script src="app.js"></script>
+<script src="chant-engine/engine.js?v=rail-1"></script>
+<script src="chant-engine/adapters/cart.js?v=rail-1"></script>
+<script src="receipt.js?v=rail-1"></script>
+<script src="app.js?v=rail-1"></script>
 </body>
 </html>
