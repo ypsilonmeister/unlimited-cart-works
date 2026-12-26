@@ -3,11 +3,13 @@
 const $=s=>document.querySelector(s)
 const MIXIDS=categories.map(c=>c.mixId)
 const catIdOf=k=>packCat[data[k][0]]||'shop'
+const packIdsFor=cat=>data.flatMap((_,k)=>catIdOf(k)===cat?[String(k)]:[]);
 const engine=ChantEngine.createChantEngine(CartAdapter.cartConfig(data,{
-mixedPackIds:['yaminabe-men'],
-bowlPackIds:data.map((row,k)=>k).filter(k=>catIdOf(k)==='men').map(String),
+mixedPackIds:MIXIDS.filter(id=>id!=='yaminabe'),
+bowlPackIds:packIdsFor('men'),
+railPackIds:packIdsFor('rail'),
 shortNames:{'ラーメン二郎':'二郎','天下一品':'天一','蒙古タンメン中本':'中本','セブン-イレブン':'セブン','マツモトキヨシ':'マツキヨ','ヴィレッジヴァンガード':'ビレバン','紀伊國屋書店':'紀伊國屋','業務スーパー':'業スー','東急ハンズ':'ハンズ','ヨドバシカメラ':'ヨドバシ'},
-mixedPoolFor(baseId){const cat=catIdOf(Number(baseId||'0'));const ids=[];data.forEach((row,k)=>{if(catIdOf(k)===cat)ids.push(String(k))});return ids}
+mixedPoolFor(baseId){return packIdsFor(catIdOf(Number(baseId||'0')))}
 }))
 const categoryById = Object.fromEntries(categories.map(c => [c.id, c]));
 const packsByCat = Object.fromEntries(categories.map(c => [c.id, data.flatMap(([name], i) =>
@@ -59,21 +61,22 @@ const rows=Array.from({length:8}, (_,i) => {
 
 function render() {
   const {s,mixed,base,pack,cat}=presentation();
-  const menu=packsByCat[cat.id], isBowl=cat.id==='men';
+  const menu=packsByCat[cat.id];
   document.body.dataset.cat=cat.id; document.title=cat.title+' ｜ '+cat.sub;
   $('#brand').textContent=cat.title; $('#sub').textContent=cat.sub;
-  $('#tagline').textContent=isBowl?'いつもの一杯を、八節の詠唱に。':'いつもの買い物を、八節の詠唱に。';
-  $('#pack-label').textContent=(isBowl?'召喚する一杯':'召喚する店')+'（'+menu.length+'）';
-  $('#mixlabel').textContent=(isBowl?'麺の':'店の')+'語彙だけを混ぜる';
+  $('#tagline').textContent=cat.tagline;
+  $('#pack-label').textContent=cat.picker+'（'+menu.length+'）';
+  $('#mixlabel').textContent=cat.mixLabel;
   $('#mix').setAttribute('aria-checked',String(mixed));
   categoryButtons.forEach((b,id)=>b.setAttribute('aria-pressed',String(id===cat.id)));
   if (currentList!==cat.id) {
     $('#shops').replaceChildren(...menu.map(({id,name})=>new Option(name,id))); currentList=cat.id;
   }
   $('#shops').value=base;
-  $('#ticket-en').textContent=isBowl?'NOODLE TICKET':'CHANT RECEIPT';
+  $('#ticket-en').textContent=cat.ticketEn;
   $('#receipt-head').textContent=cat.title+'　/　'+cat.receipt;
   $('#receipt-foot').textContent=cat.footer; $('#seal').textContent=pack[0];
+  $('#fiction-label').textContent=cat.fictionLabel||''; $('#fiction-label').hidden=!cat.fictionLabel;
   $('#title').textContent=mixed?cat.mixName:pack[2]; $('#undo').disabled=!engine.historyLength();
   engine.getLines().forEach(([e,j],i)=>{
     const ui=rows[i], locked=!!s.locks[i];
@@ -138,7 +141,20 @@ $('#png').onclick=()=>{
 function restore() {
   const match=location.hash.match(/^#s=([^&]*)/);
   if(!match) return;
-  if (!engine.decodeShare(match[1])) { notice('共有URLを読み込めません。今の詠唱は変えていません。'); return; }
+  let ok=false;
+  try {
+    ok=engine.batch(()=>{
+      if(!engine.decodeShare(match[1])) return false;
+      const {s,cat,mixed,base}=presentation();
+      // The app's categories are disjoint; a malformed token cannot pair a
+      // category's virtual pack with an unrelated carrier or vocabulary.
+      const allowed=mixed?packIdsFor(cat.id):[base];
+      if (catIdOf(Number(base))!==cat.id || s.picks.some(p=>!allowed.includes(p.pack)))
+        throw new Error('Share contains incompatible packs');
+      return true;
+    });
+  } catch { /* batch restores the previous poem and Undo on a mismatch */ }
+  if (!ok) { notice('共有URLを読み込めません。今の詠唱は変えていません。'); return; }
   notice('共有された詠唱を復元しました');
 }
 window.addEventListener('hashchange',()=>{restore(); render();});

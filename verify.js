@@ -11,9 +11,17 @@ function check(name, ok, detail = '') {
 
 // --- data.js ---
 const dataCode = fs.readFileSync(path.join(__dirname, 'data.js'), 'utf8');
-const data = eval(dataCode + '\n; data');
+const {data, categories, packCat} = eval(dataCode + '\n; ({data, categories, packCat})');
+const railNames=['JR東日本','JR東海','京急','東急','小田急','京王','京成','東京メトロ','JR西日本','阪急','京阪','近鉄','東武','西武','名鉄','南海'];
+const catOf=i=>packCat[data[i][0]]||'shop';
+const idsOf=c=>data.flatMap((_,i)=>catOf(i)===c?[String(i)]:[]);
 check('data.js が読み込める', Array.isArray(data));
-check('店が8件以上ある', data.length >= 8, `actual=${data.length}`);
+check('分類が店・麺・鉄',categories.map(c=>c.id).join('/')==='shop/men/rail');
+check('店30・麺7・鉄16',idsOf('shop').length===30 && idsOf('men').length===7 && idsOf('rail').length===16);
+check('鉄道のパック順序と旧37件の番号を維持',JSON.stringify(data.slice(37).map(row=>row[0]))===JSON.stringify(railNames));
+// Legacy v1 links store positional IDs; preserve the original 37 names and their order. Any future data edit
+// should intentionally review this baseline checksum rather than silently changing existing links.
+check('旧37パックの語彙・順序を維持',require('node:crypto').createHash('sha256').update(JSON.stringify(data.slice(0,37))).digest('hex')==='b41ec394f44b1504d227e2225667fc3480ce9bc33bb37edcb3ccaf66f54756f7');
 
 const SLOTS = [[0], [1, 2], [3], [4], [5], [6], [7], []];
 // index.html の poem() と同じ組み立てを再現する
@@ -27,7 +35,7 @@ function poem(k, v) {
     ['I have seen over a thousand ' + d + '.', '幾たびの' + D + 'を越えて不敗'],
     ['Unknown to ' + f + ',', 'ただの一度も' + F],
     ['Nor known to ' + g + '.', 'ただの一度も' + G],
-    ['Have endured ' + h + ' to fill my cart.', '彼の者は常に独り　' + H],
+    ['Have endured ' + h + (catOf(k)==='rail'?' to reach my destination.':' to fill my cart.'), '彼の者は常に独り　' + H],
     ['Yet, these hands will never hold ' + i + '.', '故に、' + I],
     ['So as I pray, Unlimited ' + e + ' Works.', 'その体は、きっと' + n + 'で出来ていた'],
   ];
@@ -39,6 +47,10 @@ data.forEach((shop, k) => {
   // 生成チェック: 組合せ総数が上限以下なら全数え上げ、それを超えたら
   // 「全候補を最低1回は使う生成」＋「決定的サンプリング」で代替する
   const counts = shop.slice(3).map((p) => p.split('|').length);
+  if(catOf(k)==='rail') {
+    check(`${label}: 各枠10候補（80候補）`,counts.every(c=>c===10),counts.join('/'));
+    check(`${label}: 英日ペアが欠落していない`,shop.slice(3).every((p,j)=>p.split('|').every(v=>j===0?!v.includes('/')&&!!v.trim():v.split('/').length===2&&v.split('/').every(x=>!!x.trim()))));
+  }
   const total = counts.reduce((a, b) => a * b, 1);
   const FULL_LIMIT = 2000000;
   let bad = 0;
@@ -104,7 +116,7 @@ if (fs.existsSync(enginePath) && fs.existsSync(adapterPath)) {
     counts.forEach((c, j) => {
       for (let idx = 0; idx < c; idx++) {
         const v = Array(8).fill(0); v[j] = idx;
-        const e = createChantEngine(cartConfig(data, {}));
+        const e = createChantEngine(cartConfig(data, {railPackIds:idsOf('rail')}));
         if (!e.decodeShare('v1.' + k + '.' + v.join(','))) { bad++; continue; }
         total++;
         const lines = e.getLines();
@@ -113,6 +125,26 @@ if (fs.existsSync(enginePath) && fs.existsSync(adapterPath)) {
     });
   });
   check(`エンジン経由の生成が現行 poem() と一致（全候補カバレッジ ${total}件）`, bad === 0, bad ? `bad=${bad}` : '');
+  const options={mixedPackIds:categories.map(c=>c.mixId),railPackIds:idsOf('rail'),bowlPackIds:idsOf('men'),
+    mixedPoolFor(base){return idsOf(catOf(Number(base||0)));}};
+  const e=createChantEngine(cartConfig(data,options));
+  let mixedBad=0, roundtrips=0;
+  for(const cat of categories) {
+    const allowed=idsOf(cat.id);
+    for(const id of allowed) {
+      e.setPack(id); e.setPack(cat.mixId);
+      for(let n=0;n<40;n++){
+        e.rollAll({full:true});
+        const state=e.getState();
+        if(state.picks.some(p=>!allowed.includes(p.pack))) mixedBad++;
+        const token=e.encodeSnapshot(), e2=createChantEngine(cartConfig(data,options));
+        if(!e2.decodeShare(token)||JSON.stringify(e2.getLines())!==JSON.stringify(e.getLines())) mixedBad++;
+        roundtrips++;
+      }
+    }
+  }
+  check('全53召喚先の闇鍋抽選＋v2復元（'+roundtrips+'件）',mixedBad===0,'混合越境・復元不一致='+mixedBad);
+
 } else {
   check('chant-engine submodule がある（結合検証のため要チェックアウト）', false, 'submodule 未取得');
 }
