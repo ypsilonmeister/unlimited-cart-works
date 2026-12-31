@@ -28,7 +28,7 @@
 ### 関西4社：実在する舞台と、作った話
 
 - **JR西日本「無限の環状分岐」**｜[近畿エリア路線図](https://www.jr-odekake.net/station/pdf/ubn.pdf)・[大阪環状線ほかの停車駅案内図](https://www.jr-odekake.net/station/pdf/teisya_02.pdf)・[新快速の車内・Aシート案内](https://www.jr-odekake.net/railroad/service/pdf/pamphlet.pdf)。大阪環状線の環、西九条から桜島方面へのゆめ咲線、天王寺側から大和路・阪和方面へ伸びる経路、琵琶湖線・新快速を着想元にした。すべての列車が一周するという意味ではない。梅干しの京橋や方位磁針に内回りを聞く旅人は創作。
-- **阪急「無限の窓辺庭園」**｜[路線・駅](https://www.hankyu.co.jp/station/index.html)・[阪急の車両図鑑](https://www.hankyu.co.jp/railfan/maroon/index.html)・[京とれいん 雅洛の車両案内](https://www.hankyu.co.jp/kyotrain-garaku/)。神戸・宝塚・京都の各線、十三・桂、マルーン／木目調／緑の座席生地、雅洛の季節ごとの意匠・円窓・坪庭は実在。雅洛の仕様を阪急の全車に一般化しない。景色を葉書に押し込む写生帳の主は創作。
+- **阪急「無限のマルーン」**｜[路線・駅](https://www.hankyu.co.jp/station/index.html)・[阪急の車両図鑑](https://www.hankyu.co.jp/railfan/maroon/index.html)・[京とれいん 雅洛の車両案内](https://www.hankyu.co.jp/kyotrain-garaku/)。神戸・宝塚・京都の各線、十三・桂、マルーン／木目調／緑の座席生地、雅洛の季節ごとの意匠・円窓・坪庭は実在。雅洛の仕様を阪急の全車に一般化しない。景色を葉書に押し込む写生帳の主は創作。
 - **京阪「無限の二階窓」**｜[公式路線図](https://www.keihan.co.jp/traffic/station/pdf/rosenzu.pdf)・[8000系車両案内](https://www.keihan.co.jp/traffic/railfan/vehicle/8000.html)・[プレミアムカー](https://www.keihan.co.jp/traffic/premiumcar/about/)・[駅名と読み](https://www.keihan.co.jp/traffic/ticket/information/kirotei.html)。8000系のダブルデッカーとプレミアムカーは別の車両。前者には二つの階の異なる眺め、後者のエンブレムには金色の鳩と三つ星がある。宇治線・交野線の分岐、私市の読みも実在。鳩のお辞儀や二階建ての日記は旅人の空想で、座席や券の購入案内ではない。
 - **近鉄「無限の特急色見本」**｜[特急系統図](https://www.kintetsu.co.jp/gyoumu/Express/pdf/express_system_chart.pdf)・[ひのとり](https://www.kintetsu.co.jp/senden/hinotori/)・[しまかぜ](https://www.kintetsu.co.jp/senden/shimakaze/)・[あをによし](https://www.kintetsu.co.jp/senden/aoniyoshi/)・[青の交響曲](https://www.kintetsu.co.jp/senden/blue_symphony/)。名阪のひのとり、志摩方面のしまかぜ、奈良を訪れるあをによし、吉野方面の青の交響曲の実在の車体色・行先を区別した。志摩で海を塗り残したこと、色鉛筆が先に終点に着いたことは架空。どの会社の詠唱も、時刻・運賃・予約方法の案内ではない。
 

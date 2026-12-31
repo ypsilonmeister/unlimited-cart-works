@@ -8,7 +8,7 @@ const engine=ChantEngine.createChantEngine(CartAdapter.cartConfig(data,{
 mixedPackIds:MIXIDS.filter(id=>id!=='yaminabe'),
 bowlPackIds:packIdsFor('men'),
 railPackIds:packIdsFor('rail'),
-shortNames:{'ラーメン二郎':'二郎','天下一品':'天一','蒙古タンメン中本':'中本','セブン-イレブン':'セブン','マツモトキヨシ':'マツキヨ','ヴィレッジヴァンガード':'ビレバン','紀伊國屋書店':'紀伊國屋','業務スーパー':'業スー','東急ハンズ':'ハンズ','ヨドバシカメラ':'ヨドバシ'},
+shortNames:{'ラーメン二郎':'二郎','天下一品':'天一','蒙古タンメン中本':'中本','セブン-イレブン':'セブン','マツモトキヨシ':'マツキヨ','ヴィレッジヴァンガード':'ビレバン','紀伊國屋書店':'紀伊國屋','業務スーパー':'業スー','東急ハンズ':'ハンズ','ヨドバシカメラ':'ヨドバシ','阪急':'マルーン'},
 mixedPoolFor(baseId){return packIdsFor(catIdOf(Number(baseId||'0')))}
 }))
 const categoryById = Object.fromEntries(categories.map(c => [c.id, c]));
