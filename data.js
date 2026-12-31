@@ -600,7 +600,7 @@ const data=[
 [
   "阪急",
   "Hankyu",
-  "無限の窓辺庭園",
+  "無限のマルーン",
   "maroon pencil case|green seat swatch|Umeda sketchbook|round Garaku window|miniature courtyard|Juso bookmark|Katsura pocket map|woodgrain notebook|little paper fan|Kawaramachi postcard",
   "Maroon paint/マルーンの塗料|A woodgrain panel/木目調の化粧板|Green upholstery/緑の座席生地|A Garaku window frame/雅洛の円い窓枠|The map at Juso/十三で開く路線図|A fan on the side of a train/車体に描かれた扇|A courtyard on wheels/車内の坪庭|A line drawn to Takarazuka/宝塚へ引いた一本線|A Katsura transfer arrow/桂の乗換矢印|A swatch of autumn maple/楓の文様の見本",
   "Maroon ink/マルーンのインク|The green of a quiet seat/静かな座席の緑|Maple red in a Garaku car/雅洛の車内を彩る楓の赤|A glint on the polished flank/磨かれた車体の光沢|The grain in a door panel/扉の化粧板の木目|A little Kyoto sunlight/車内に差す京都の日差し|A breeze from the direction of Kobe/神戸のほうから来る風|The hush of a miniature garden/小さな庭の静けさ|The sweep of a painted fan/描かれた扇の広がり|Tea cooling at Kawaramachi/河原町で冷ますお茶",

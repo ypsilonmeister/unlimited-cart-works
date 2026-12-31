@@ -86,6 +86,31 @@ async function run(b,url,w,h,tag){
    A.ok((await texts(other))[5][0].endsWith('to reach my destination.'));
    A.equal((await texts(other)).length,8);
    A.ok(await other.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'rail ticket does not overflow');
+   if(name==='阪急'){
+     A.equal(await other.locator('#title').textContent(),'無限のマルーン');
+     const checkMaroon=async()=>{
+       const lines=await texts(other);
+       A.equal(lines[0][1],'――体はマルーンで出来ている');
+       A.match(lines[7][1],/^――その体は、きっとマルーンで出来ていた/);
+       A.equal(await other.locator('#seal').textContent(),'阪急');
+     };
+     await checkMaroon();
+     await other.locator('#roll').click();await checkMaroon();
+     await other.getByRole('button',{name:'第8節を再抽選'}).click();await checkMaroon();
+     const firstClosing=(await texts(other))[7][1];
+     await other.getByRole('button',{name:'第8節を再抽選'}).click();await checkMaroon();
+     const secondClosing=(await texts(other))[7][1];
+     A.notEqual(firstClosing,secondClosing);
+     A.match(firstClosing+' '+secondClosing,/無限のマルーン/);
+     await other.locator('#mix').click();await checkMaroon();
+     await other.locator('#mix').click();await checkMaroon();
+     await other.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__written=text;}}}));
+     await other.locator('#share').click();
+     const hankyuShare=new URL(await other.evaluate(()=>window.__written));
+     const restored=await ctx.newPage();restored.on('pageerror',e=>errors.push(e.message));await restored.goto(url+hankyuShare.hash);
+     A.deepEqual(await texts(restored),await texts(other));A.equal(await restored.locator('#seal').textContent(),'阪急');
+     await restored.close();
+   }
  }
  await other.locator('.line').nth(2).click();
  await other.locator('#en').fill('This voyage will be remembered.');await other.locator('#ja').fill('旅の記憶は消えない。');await other.getByRole('button',{name:'反映して固定'}).click();
